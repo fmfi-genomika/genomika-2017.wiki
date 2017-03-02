@@ -23,6 +23,8 @@ http://www.kegg.jp/dbget-bin/www_bget?yli:YALI0A11473g
 * Ortholog, Paralog list
 * Gene cluster - table of other organisms with same genes in same order
 * GFIT (Gene Function Identification Tool) table is created detailing the information about best-hit genes, including paralogs, in all other genomes
+* Position in the chromozome
+* DNA sequence, protein sequence
 
 **licence:**
 
