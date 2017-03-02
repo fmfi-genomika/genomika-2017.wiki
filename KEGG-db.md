@@ -16,7 +16,7 @@ http://www.kegg.jp/kegg-bin/show_genomemap?ORG=yli&CHR=A&START_POS=1050001 - and
 
 http://www.kegg.jp/dbget-bin/www_bget?yli:YALI0A11473g 
 
-**Data for one gene:**
+**Data for one gene:** (http://www.kegg.jp/kegg/document/help_bget_genes.html)
 * Definition
 * Organism name
 * Link to pathways - described below
