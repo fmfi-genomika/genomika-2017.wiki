@@ -13,3 +13,5 @@ Existing resources:
 * FungiDB [http://fungidb.org/fungidb/] (forms a part of EuPathDB [http://eupathdb.org/eupathdb/])
 * UCSC browser for sacCer [http://genome-euro.ucsc.edu/] (three versions of the sequence, potentially different tracks), browser mirror with specific information (includes sacCer and yarLip) [http://rohsdb.cmb.usc.edu/]
 
+Installation of UCSC genome browser
+* [http://www.oliverelliott.org/article/bioinformatics/tut_genomebrowser/ unofficial tutorial]
