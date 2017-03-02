@@ -26,6 +26,9 @@ http://www.kegg.jp/dbget-bin/www_bget?yli:YALI0A11473g
 * Position in the chromozome
 * DNA sequence, protein sequence
 
+**Download gene data**
+http://www.bioinformatics.jp/en/keggftp.html - vyzera, ze treba za to platit
+
 **licence:**
 
 http://www.kegg.jp/kegg/legal.html - Academic users may freely use the KEGG website at http://www.kegg.jp/ or its mirror site at GenomeNet http://www.genome.jp/kegg/. Academic users may also freely link to the KEGG website.
