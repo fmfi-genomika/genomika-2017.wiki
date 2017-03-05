@@ -5,7 +5,7 @@ by [unofficial tutorial](http://www.oliverelliott.org/article/bioinformatics/tut
 
 Please, do not be afraid. In fact, it can only take you two lines of code. 
 
-    https://raw.githubusercontent.com/maximilianh/browserInstall/master/browserSetup.sh`
+    wget https://raw.githubusercontent.com/maximilianh/browserInstall/master/browserSetup.sh
     bash installBrowser.sh
 
 Refer to [E-notações](https://enotacoes.wordpress.com/2009/09/03/installing-a-minimal-ucsc-mirror-in-ubuntu-jaunty-64-bits/)  (I know that the name is scary)
