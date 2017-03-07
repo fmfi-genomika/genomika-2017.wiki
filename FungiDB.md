@@ -18,6 +18,15 @@ Tracks:
 * Orthology and synteny
   * Syntenic Sequences and Genes (Shaded by Orthology)
 * Genetic variation
+  * A. fumigatus Af293
+    * Aligned SNPs (Paired-End)
+      * Multiple A. fumigatus Strains
+        * Aligned Genomic Sequence Reads
+          * A1163 Coverage aligned to afumAf293 [Reads < 3k; Bases < 100bp]
+    * Aligned genome sequence reads
+      * Multiple A. fumigatus Strains
+  * DNA polymorphism
+    * SNPs by coding potential
 * Transcriptomics
 * Sequence analysis
   * BLAT and Blast Alingments
@@ -25,5 +34,16 @@ Tracks:
     * NRDB BLAT Alignments
     * Popset Isolate Sequence Alignments
   * Coding Potential
+    * 3-frame translation (forward; zoom to <400nt for sequence)
+    * ORF >= 150 nucleotides (50 amino acids)
+    * ORF >= 600 nucleotides (200 amino acids)
+    * 3-frame translation (reverse; zoom to <400nt for sequence)
+    * ORF >= 300 nucleotides (100 amino acids)
   * Sequence composition, complexity and repeats
+    * Low Complexity Regions
+    * Sequence/GC content (zoom to <130 nt for sequence)
+    * Tandem Repeats
   * Sequence sites, features and motifs  click to open all subtracks
+    * DNA binding
+      * Restriction Sites
+        * Restriction Sites
