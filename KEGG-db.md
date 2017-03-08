@@ -15,7 +15,12 @@ http://www.kegg.jp/kegg-bin/show_organism?org=yli
 * Chromozome - number, sequence, length 
 * References
 
-## pathway maps
+## Other info
+* Brite hierarchy
+* KEGG Modules (Pathway modules - Carbohydrate and lipid metabolism..., Structural complex - Energy metabolism, Genetic information processing..., Functional set - Environmental information processing.., Signature module - Gene set)
+* Taxonomy
+
+## Pathway maps
 Can be browsed for each organism - showed as picture, for example: 
 http://www.kegg.jp/kegg-bin/show_pathway?yli01100
 Might be downloaded (after paid subscription) as XML
