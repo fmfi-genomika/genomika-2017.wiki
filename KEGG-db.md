@@ -4,6 +4,20 @@ http://www.kegg.jp/kegg-bin/show_organism?org=sce
 
 http://www.kegg.jp/kegg-bin/show_organism?org=yli
 
+## Genome info
+* Name of organism
+* Aliases
+* database name
+* Annotation (manual/automated)
+* Lineage
+* Data source
+* Original DB
+* Chromozome:
+** Number
+** Sequence (link to)
+** Length
+* References
+
 ## pathway maps
 
 KEGG markup language - http://www.kegg.jp/kegg/xml/docs/
