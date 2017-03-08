@@ -13,9 +13,9 @@ http://www.kegg.jp/kegg-bin/show_organism?org=yli
 * Data source
 * Original DB
 * Chromozome:
-** Number
-** Sequence (link to)
-** Length
+⋅⋅* Number
+⋅⋅* Sequence (link to)
+⋅⋅* Length
 * References
 
 ## pathway maps
