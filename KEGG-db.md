@@ -1,14 +1,16 @@
+## Links to organisms 
+
 http://www.kegg.jp/kegg-bin/show_organism?org=sce
 
 http://www.kegg.jp/kegg-bin/show_organism?org=yli
 
-**pathway maps:**
+## pathway maps
 
 KEGG markup language - http://www.kegg.jp/kegg/xml/docs/
 
 pathway maps in XML - http://www.kegg.jp/kegg/xml/
 
-**Genome map**
+## Genome map
 
 http://www.kegg.jp/kegg-bin/show_genomemap_top?org_id=yli - can be zoomed to some chromozome:
 
@@ -16,7 +18,8 @@ http://www.kegg.jp/kegg-bin/show_genomemap?ORG=yli&CHR=A&START_POS=1050001 - and
 
 http://www.kegg.jp/dbget-bin/www_bget?yli:YALI0A11473g 
 
-**Data for one gene:** (http://www.kegg.jp/kegg/document/help_bget_genes.html)
+## Data for one gene: 
+(http://www.kegg.jp/kegg/document/help_bget_genes.html)
 * Definition
 * Organism name
 * Link to pathways - described below
@@ -26,10 +29,10 @@ http://www.kegg.jp/dbget-bin/www_bget?yli:YALI0A11473g
 * Position in the chromozome
 * DNA sequence, protein sequence
 
-**Download gene data**
+## Download gene data
 http://www.bioinformatics.jp/en/keggftp.html - vyzera, ze treba za to platit
 
-**licence:**
+## licence
 
 http://www.kegg.jp/kegg/legal.html - Academic users may freely use the KEGG website at http://www.kegg.jp/ or its mirror site at GenomeNet http://www.genome.jp/kegg/. Academic users may also freely link to the KEGG website.
 Academic users may subscribe to the KEGG ftp site managed by NPO Bioinformatics Japan for downloading the entire KEGG data set. Academic users may freely download the KEGG MEDICUS data as provided at the GenomeNet ftp site at ftp://ftp.genome.jp/pub/kegg
