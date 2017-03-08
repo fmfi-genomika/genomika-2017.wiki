@@ -16,7 +16,9 @@ http://www.kegg.jp/kegg-bin/show_organism?org=yli
 * References
 
 ## pathway maps
-
+Can be browsed for each organism - showed as picture, for example: 
+http://www.kegg.jp/kegg-bin/show_pathway?yli01100
+Might be downloaded (after paid subscription) as XML
 KEGG markup language - http://www.kegg.jp/kegg/xml/docs/
 
 pathway maps in XML - http://www.kegg.jp/kegg/xml/
