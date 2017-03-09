@@ -1,10 +1,14 @@
 '''[[Home]]'''
+
 '''Software installation'''
 * [[Genome Browser]]
+
+'''Data processing'''
+* [[Genome fasta files]]
+
 '''Data sources'''
 * [[EnsembleFungi]]
 * [[FungiDB]]
 * [[KEGG db]]
 * [[Saccharomyces Genome Database (SGD)]]
 * [[UCSC genome browser]]
-'''Data processing'''
