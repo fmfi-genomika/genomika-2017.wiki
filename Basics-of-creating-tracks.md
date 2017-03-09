@@ -23,7 +23,9 @@ Make all files readable and writable for www-data
 
 Copy file /data/.hg.conf to your home directory! (this will allow database access)
 Set rights:
+
     chmod og-rw ~/.hg.conf
 
 Access sacCer3 database:
+
     hgsql sacCer3
