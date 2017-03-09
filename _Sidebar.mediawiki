@@ -7,6 +7,7 @@
 * [[Genome fasta files]]
 
 '''Data sources'''
+* [[Data sources overview]]
 * [[EnsembleFungi]]
 * [[FungiDB]]
 * [[KEGG db]]
