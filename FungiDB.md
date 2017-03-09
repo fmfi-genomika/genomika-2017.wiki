@@ -47,3 +47,8 @@ Tracks:
     * DNA binding
       * Restriction Sites
         * Restriction Sites
+
+## Data Access Policy
+http://fungidb.org/fungidb/showXmlDataContent.do?name=XmlQuestions.About#use
+
+The data at this site is provided freely for public use, through the contributions of many researchers including those involved in generating the genome sequences. The data is not guaranteed to be accurate as it often reflects the results of ongoing research. When using data obtained from FungiDB or an EuPathDB project, it is important to cite the original publications and contributors of that data.
