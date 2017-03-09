@@ -51,6 +51,20 @@ Browser: http://fungidb.org/cgi-bin/gbrowse/fungidb
       * Restriction Sites
         * Restriction Sites
 
+## How to get to chromosome
+* On top right of FungiDB, there is box labeled Gene Text Search.
+* You can write there, for example "Saccharomyces cerevisiae".
+* It will open a search.
+* The second big box is filter, you can filter by organism. So choose section "Saccharomyces", and there "Saccharomyces cerevisiae".
+* You will then see only results for this organism.
+* In the third box, you can choose between two tabs: Gene Results, Genome view
+* If you want to see whole chromosomes, you choose Genome View.
+* There, you will see all chromosomes for "Saccharomyces cerevisiae".
+* CHoose, for example VIII chromosome. You should be on page http://fungidb.org/fungidb/app/record/genomic-sequence/BK006934
+* From section "Sequence analysis", you can get to genome browser.
+* In Genome browser, in tab "Select Tracks", choose all tracks you want to see.
+
+
 ## Data Access Policy
 http://fungidb.org/fungidb/showXmlDataContent.do?name=XmlQuestions.About#use
 
