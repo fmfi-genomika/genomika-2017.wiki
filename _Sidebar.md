@@ -1,12 +1,14 @@
-'''[[Home]]'''
+**[[Home]]**
 
-'''Software installation'''
+**[[Basics of creating tracks]]**
+
+**Software installation**
 * [[Genome Browser]]
 
-'''Data processing'''
+**Data processing**
 * [[Genome fasta files]]
 
-'''Data sources'''
+**Data sources**
 * [[Data sources overview]]
 * [[EnsembleFungi]]
 * [[FungiDB]]
