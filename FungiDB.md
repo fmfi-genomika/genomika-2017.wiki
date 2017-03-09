@@ -7,6 +7,8 @@ Browser: http://fungidb.org/cgi-bin/gbrowse/fungidb
 
 [**Synteny**](http://fungidb.org/fungidb/app/record/gene/YHR169W#SyntenyGbrowseUrl)
 
+Example of a gene: http://fungidb.org/fungidb/app/record/gene/YIL009C-A
+
 ##Tracks
 
 * Gene Models
