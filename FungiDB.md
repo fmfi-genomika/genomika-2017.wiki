@@ -5,6 +5,8 @@ Saccharomyces cerevisiae gff: http://fungidb.org/common/downloads/Current_Releas
 
 Browser: http://fungidb.org/cgi-bin/gbrowse/fungidb
 
+[**Synteny**](http://fungidb.org/fungidb/app/record/gene/YHR169W#SyntenyGbrowseUrl)
+
 ##Tracks
 
 * Gene Models
