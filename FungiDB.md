@@ -5,7 +5,8 @@ Saccharomyces cerevisiae gff: http://fungidb.org/common/downloads/Current_Releas
 
 Browser: http://fungidb.org/cgi-bin/gbrowse/fungidb
 
-Tracks:
+##Tracks
+
 * Gene Models
   * Introns
     * RNASeq Unified Splice Site Junctions (filtered)
