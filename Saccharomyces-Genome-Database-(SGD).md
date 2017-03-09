@@ -3,7 +3,7 @@ According to the terms of use, we can't redistribute the data, but [here](http:/
 SGD is the keeper of the reference genome sequence for the budding yeast S. cerevisiae. Link: 
 [http://www.yeastgenome.org/strain/S288C/overview](http://www.yeastgenome.org/strain/S288C/overview)
 
-Besides the reference genome and all annotated sequence features the genome browser offers 235 tracks that are results of these types of experiments:
+Besides the reference genome and all annotated sequence features the genome browser offers 233 tracks that are results of these types of experiments:
 * ChIP-chip
 * ChIP-seq
 * Chromatin immunoprecipitation with exonuclease sequencing assay (ChIP-exo)
