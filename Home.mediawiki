@@ -5,6 +5,3 @@ A project to create a local copy of [http://genome-euro.ucsc.edu/ UCSC genome br
 We start with genomes of [https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae Saccharomyces cerevisiae] (strain S288c) and [https://www.ncbi.nlm.nih.gov/pubmed/23038056 Yarrowia lipolytica] (strain CLIB122). We will denote them by UCSC-style abbreviations sacCer and yarLip. 
 
 Existing resources: [[Data sources overview]]
-
-Installation of UCSC genome browser
-* [http://www.oliverelliott.org/article/bioinformatics/tut_genomebrowser/ unofficial tutorial]
