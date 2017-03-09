@@ -33,11 +33,11 @@ Short match - shows all occurrences of a selected short motif within the display
 
 * Req. CHIP-chip - shows the location of the probes spotted on a slide in the chromatin immunoprecipitation/microarray hybridization (ChIP-chip) experiments described in Harbison, Gordon et al. below
 * ORegAnno - displays literature-curated regulatory regions, transcription factor binding sites, and regulatory polymorphisms from ORegAnno [color diff]
-### regulatory regions (shown in light blue)
-### regulatory polymorphisms (shown in dark blue)
-### transcription factor binding sites (shown in orange)
-### regulatory haplotypes (shown in red)
-### miRNA binding sites (shown in blue-green)
+  * regulatory regions (shown in light blue)
+  * regulatory polymorphisms (shown in dark blue)
+  * transcription factor binding sites (shown in orange)
+  * regulatory haplotypes (shown in red)
+  * miRNA binding sites (shown in blue-green)
 
 * Reg.Module - shows predicted transcription factor binding sites based on sequence similarities upstream of coordinately expressed genes.
 
