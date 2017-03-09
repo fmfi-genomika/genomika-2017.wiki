@@ -25,7 +25,10 @@
 2. Gene annotation
     * More about gene build
     * Gene
-    * Transcript
+    * Transcript - Tracks
+        * Protein Domains - Gene3D, HAMAP, PANTHER, PIRSF, PROSITE patterns, PROSITE profiles, Pfam, Prints, ProDom, SMART, Superfamily, TIGRFAM
+        * Protein Features - Cleavage site (Signalp), Coiled-coils (Ncoils), Low complexity (Seg), Transmembrane helices
+        * Informations and decorations - Display empty tracks, Display in-track labels, Highlight current feature, Scale bar
 
 3. Comparative genomics
     * [More about comparative analyses](http://ensemblgenomes.org/info/data/whole_genome_alignment)
