@@ -11,15 +11,15 @@ Besides the reference genome and all annotated sequence features the genome brow
 * Chromatin immunoprecipitation with exonuclease sequencing assay (ChIP-exo)
 * DNA sequence variation detection by tiling array
 * DNA sequencing
-* DNAse footprinting assay
+* DNAse footprinting
 * PARS
-* RNA-seq assay
+* RNA-seq
 * Serial Analysis of Gene Expression (SAGE)
 * TATL-seq
 * TL-seq
-* micrococcal nuclease digestion followed by high throughput sequencing assay
-* micrococcal nuclease digestion followed by tiling array assay
-* transcription profiling by tiling array assay	translation profiling assay
+* micrococcal nuclease digestion followed by high throughput sequencing
+* micrococcal nuclease digestion followed by tiling array
+* transcription profiling by tiling array assay	translation profiling
 
 Link to the data: [http://www.yeastgenome.org/download-data](http://www.yeastgenome.org/download-data)
 
