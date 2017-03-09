@@ -55,17 +55,17 @@ Ensembl imposes no restrictions on access to, or use of, the data provided and t
 
 1. Genome Assembly
     * [More information and statistics](http://fungi.ensembl.org/Yarrowia_lipolytica/Info/Annotation/)
-    * [Whole genome](http://fungi.ensembl.org/Yarrowia_lipolytica/Location/Genome)
-    * Example region in detail [B:853406-854968](http://fungi.ensembl.org/Yarrowia_lipolytica/Location/View?r=B:853406-854968)
-    * Example chromosome summary [B:1204522-1254527](http://fungi.ensembl.org/Yarrowia_lipolytica/Location/Chromosome?r=B:1204522-1254527)
+    * [Whole genome](http://fungi.ensembl.org/Yarrowia_lipolytica/Location/Genome) - in section Genome Assembly click on link view karyotype.  
+    * Example region in detail [B:853406-854968](http://fungi.ensembl.org/Yarrowia_lipolytica/Location/View?r=B:853406-854968) - in the page Whole genome, you can choose region in available chromosomes. Click anywhere in chromosome and choose Jump to region view.
+    * Example chromosome summary [B:1204522-1254527] (http://fungi.ensembl.org/Yarrowia_lipolytica/Location/Chromosome?r=B:1204522-1254527) - instead of jumping to region view, you can choose chromosome summary, where some statistics about chromosome are listed.
 
 2. Gene annotation
     * [More about genebuild](http://fungi.ensembl.org/Yarrowia_lipolytica/Info/Annotation/#genebuild)
-    * Example gene [YALI0_B06347g](http://fungi.ensembl.org/Yarrowia_lipolytica/Gene/Summary?g=YALI0_B06347g;r=B:853406-854968;t=CAG82795)
-    * Example transcript [YALI0_B06347g-1 CAG82795](http://fungi.ensembl.org/Yarrowia_lipolytica/Transcript/Summary?g=YALI0_B06347g;r=B:853406-854968;t=CAG82795)
+    * Example gene [YALI0_B06347g](http://fungi.ensembl.org/Yarrowia_lipolytica/Gene/Summary?g=YALI0_B06347g;r=B:853406-854968;t=CAG82795) - while in region view, you can click on gene and see more information about it.
+    * Example transcript [YALI0_B06347g-1 CAG82795](http://fungi.ensembl.org/Yarrowia_lipolytica/Transcript/Summary?g=YALI0_B06347g;r=B:853406-854968;t=CAG82795) - you can choose gene transcript as well.
 
 3. Comparative genomics
-    * Example genetree [YALI0_B06347g](http://fungi.ensembl.org/Yarrowia_lipolytica/Gene/Compara_Tree?g=YALI0_B06347g;r=B:853406-854968;t=CAG82795)
+    * Example genetree [YALI0_B06347g](http://fungi.ensembl.org/Yarrowia_lipolytica/Gene/Compara_Tree?g=YALI0_B06347g;r=B:853406-854968;t=CAG82795) - there is navigation menu in the gene information page. In section Comparative genomics click on Gene tree.
 
 ***
 
@@ -90,5 +90,6 @@ Ensembl imposes no restrictions on access to, or use of, the data provided and t
 
 4. Variation
     * [More about variation in Saccharomyces cerevisiae S288c](http://fungi.ensembl.org/Saccharomyces_cerevisiae/Info/Annotation#variation)
+    * [Example variant](http://fungi.ensembl.org/Saccharomyces_cerevisiae/Variation/Explore?db=core;r=II:316476-317476;source=SGRP;v=s02-316976;vdb=variation;vf=21969) - if track showing variants is active, you can click on arbitrary variant and click on More about this variant.
     * Download all variants [GVF](ftp://ftp.ensemblgenomes.org/pub/fungi/release-34/gvf/saccharomyces_cerevisiae/), [VCF](ftp://ftp.ensemblgenomes.org/pub/fungi/release-34/vcf/saccharomyces_cerevisiae/), [VEP](ftp://ftp.ensemblgenomes.org/pub/fungi/release-34/vep/saccharomyces_cerevisiae_vep_34_R64-1-1.tar.gz)
     * [Variant effect predictor](http://fungi.ensembl.org/Saccharomyces_cerevisiae/Tools/VEP)
