@@ -1,5 +1,7 @@
 [EnsembleFungi](http://fungi.ensembl.org/index.html)
 
+[Download data](http://fungi.ensembl.org/info/website/ftp/index.html?r=B:851062-854187;db=core)
+
 **Contents**
 
 1. Genome Assembly
