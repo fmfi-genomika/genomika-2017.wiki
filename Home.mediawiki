@@ -1,7 +1,0 @@
-Genomika-2017
-
-A project to create a local copy of [http://genome-euro.ucsc.edu/ UCSC genome browser] and to populate it with browsers of several yeast species. The project is part of [https://sluzby.fmph.uniba.sk/infolist/en/2-INF-269_15.html Genomics course] at Comenius University.
-
-We start with genomes of [https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae Saccharomyces cerevisiae] (strain S288c) and [https://www.ncbi.nlm.nih.gov/pubmed/23038056 Yarrowia lipolytica] (strain CLIB122). We will denote them by UCSC-style abbreviations sacCer and yarLip. 
-
-Existing resources: [[Data sources overview]]
