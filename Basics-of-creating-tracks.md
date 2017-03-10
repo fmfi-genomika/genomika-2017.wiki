@@ -3,9 +3,10 @@ Here are basic facts needed for working on the server and creating new tracks
 # Basic documentation
 
 The following files on the server contain some basic documentation:
-* Adding new tracks /kentsrc/kent/src/hg/doc/addTrack.txt
-* Documentation on how tracks for sacCer3 were built /kentsrc/kent/src/hg/makeDb/doc/sacCer3.txt
+* Adding new tracks [/kentsrc/kent/src/hg/doc/addTrack.txt](https://github.com/ucscGenomeBrowser/kent/blob/master/src/hg/doc/addTrack.txt)
+* Documentation on how tracks for sacCer3 were built [/kentsrc/kent/src/hg/makeDb/doc/sacCer3.txt](https://github.com/ucscGenomeBrowser/kent/blob/master/src/hg/makeDb/doc/sacCer3.txt)
   * We can use similar tools/commands to build our tracks
+* [File formats used in the browser](https://genome.ucsc.edu/FAQ/FAQformat)
 
 # Where to put file on the server
 
