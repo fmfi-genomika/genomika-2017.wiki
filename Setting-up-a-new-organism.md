@@ -3,7 +3,6 @@ This is what you should do if you want to replicate us:
 1. Download data from [http://fungi.ensembl.org/Yarrowia_lipolytica/Info/Index](http://fungi.ensembl.org/Yarrowia_lipolytica/Info/Index). We used Yarrowia_lipolytica.GCA_000002525.1.dna.toplevel.fa.gz. Unzip it and you get Yarrowia_lipolytica.GCA_000002525.1.dna.chromosome.A.fa . That contains all chromosomes (do not get confused by the name).
 2. Crate a new directory `yarLip` in your `gbdb/` directory and put there the .fa file. 
 3. Prepare genome files: 
-
     cd /gbdb/yarLip
     faToTwoBit Yarrowia_lipolytica.GCA_000002525.1.dna.chromosome.A.fa Yarrowia_lipolytica.GCA_000002525.1.dna.chromosome.A.2bit
     hgFakeAgp -minContigGap=1 Yarrowia_lipolytica.GCA_000002525.1.dna.chromosome.A.fa Yarrowia_lipolytica.GCA_000002525.1.dna.chromosome.A.agp
