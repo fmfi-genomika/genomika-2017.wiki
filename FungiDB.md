@@ -71,3 +71,6 @@ Example of a gene: http://fungidb.org/fungidb/app/record/gene/YIL009C-A
 http://fungidb.org/fungidb/showXmlDataContent.do?name=XmlQuestions.About#use
 
 The data at this site is provided freely for public use, through the contributions of many researchers including those involved in generating the genome sequences. The data is not guaranteed to be accurate as it often reflects the results of ongoing research. When using data obtained from FungiDB or an EuPathDB project, it is important to cite the original publications and contributors of that data.
+
+## Pathways Files
+There is folder [pathwayFiles](http://fungidb.org/common/downloads/pathwayFiles/) in Downloads -- Data Files, with two subdirectiories: KEGG and MetaCyc. Both of them are full of xgmml files.
