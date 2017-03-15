@@ -9,7 +9,7 @@ Browser: http://fungidb.org/cgi-bin/gbrowse/fungidb
 
 Example of a gene: http://fungidb.org/fungidb/app/record/gene/YIL009C-A
 
-##Tracks
+## Tracks
 
 * Gene Models
   * Introns
