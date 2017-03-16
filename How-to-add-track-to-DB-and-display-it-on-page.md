@@ -7,7 +7,7 @@ _I still have some bugs in showing track, hope someone would be able to help :).
 
 `hgLoadWiggle sacCer3 gc5Base_local gc5Base.wig -pathPrefix=/data/sacCer3/gc5BaseTrack`,
 
- it is crucial to give path to binary file or disable binary files (see hgLoad* script options) 
+ it is **crucial** to give path to binary file or disable binary files (see hgLoad* script options) 
 
 ## Update and show
 Now we have to tell browser to display our track :).
