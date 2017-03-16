@@ -16,6 +16,7 @@ This is what you should do if you want to replicate us:
 6. Find what is your secure-file-priv in mysql. `hgsql -e 'SHOW VARIABLES LIKE "secure_file_priv";' mysql` and copy `/gbdb/yarLip/bed/chromInfo/chromInfo.tab` there.  Or you can disable secure-file-priv and play with some user priviledges. 
 7. `hgLoadSqlTab yarLip chromInfo /kentsrc/kent/src/hg/lib/chromInfo.sql /var/lib/mysql-files/chromInfo.tab`
 8. 
+    hgGcPercent -wigOut -doGaps -file=stdout -win=5 -verbose=0 yarLip1 yarLip1.2bit | wigEncode stdin bed/gc5Base/gc5Base.{wig,wib} 
     hgGoldGapGl yarLip Yarrowia_lipolytica.GCA_000002525.1.dna.chromosome.A.agp 
     mkdir html
     mkdir wib
