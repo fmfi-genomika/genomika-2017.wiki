@@ -13,6 +13,7 @@ _I still have some bugs in showing track, hope someone would be able to help :).
 Now we have to tell browser to display our track :).
 * Open file /kentsrc/kent/src/hg/makeDb/trackDb/trackDb.ra to see how tracks look like.
 * Write your track into: /kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra . My track:
+
 `track gc5Base_local 
 
 shortLabel GC Percent Local
@@ -41,8 +42,8 @@ viewLimits 30:70
 
 type bigWig 0 100
 
-html gc5BaseLocal
-`
+html gc5BaseLocal`
+
 * go back to directory /kentsrc/kent/src/hg/makeDb/trackDb/ and run `make alpha`
 * now open browser and it should be working... But...
 
