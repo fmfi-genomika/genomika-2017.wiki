@@ -1,5 +1,5 @@
 ## RepeatMasker Download and Installation
-There is while [quide](http://www.repeatmasker.org/RMDownload.html), which includes registration on [giri](http://www.girinst.org/) (it can take 1-2 days to review your registration).
+There is whole [quide](http://www.repeatmasker.org/RMDownload.html), which includes registration on [giri](http://www.girinst.org/) (it can take 1-2 days to review your registration).
 
 ## Usage
 Run this code in your terminal.
