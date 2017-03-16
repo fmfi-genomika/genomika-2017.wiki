@@ -3,7 +3,7 @@ _I still have some bugs in showing track, hope someone would be able to help :).
 ## Adding track to DB
 * Create separate directory for track in `/data/sacCer3/` (whole text is about adding CG percent track to saccer).
 * create/copy track file to directory
-* copy track to db with: `hgLoad* database tableName file`, there is different hgLoad* scripts for each file type, for example I had .wig file, so I used script `hgLoadWiggle`, my command:
+* copy track to db with: `hgLoad* database tableName file`, there is different hgLoad* script for each file type, for example I had .wig file, so I used script `hgLoadWiggle`, my command:
 
 `hgLoadWiggle sacCer3 gc5Base_local gc5Base.wig -pathPrefix=/data/sacCer3/gc5BaseTrack`,
 
