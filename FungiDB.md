@@ -65,6 +65,7 @@ Example of a gene: http://fungidb.org/fungidb/app/record/gene/YIL009C-A
 * CHoose, for example VIII chromosome. You should be on page http://fungidb.org/fungidb/app/record/genomic-sequence/BK006934
 * From section "Sequence analysis", you can get to genome browser.
 * In Genome browser, in tab "Select Tracks", choose all tracks you want to see.
+* In tab "Browser", cestion "Search", in combobox choose "Download Track Data" and click "Go". It will download gff3 file with selected tracks.
 
 
 ## Data Access Policy
