@@ -7,6 +7,11 @@ One additional thing (if you don't have it already) is to install perl packege: 
 Run this code in your terminal.
 ```
 cd /directory/where/your/fasta/is
-RepeatMasker -xsmall my-file.fasta
+RepeatMasker -xsmall my-file.fasta -species "fungi"
 ```
 It will create several output files in the same directory. The most important will be called `my-file.fasta.masked`. It will include masked sequence(s) with lowercase letters. If you want repeats masked by letter `N`, omit `xsmall` option.
+
+## Outputs
+Files:
+* /data/yarlip1/repeatMasker/yarLib1.fa.masked
+* /data/sacCer3/repeatMasker/sacCer3.fa.masked
