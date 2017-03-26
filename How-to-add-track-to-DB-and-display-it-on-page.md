@@ -52,5 +52,7 @@ html gc5BaseLocal`
 
 Any suggestions? :)
 
+I had an incorrect type of data (bigWig), it should have been `type wig 0 100`.
+
 
 
