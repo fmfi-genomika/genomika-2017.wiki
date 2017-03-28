@@ -1,7 +1,5 @@
 This page explains how to add protein coding gene track to DB step by step. We followed steps given on the wiki page [How to add track to DB and display it on page](https://github.com/bbrejova/genomika-2017/wiki/How-to-add-track-to-DB-and-display-it-on-page). 
 
-***
-
 ## **Saccharomyces cerevisiae genome ([sacCer](http://fungi.ensembl.org/Saccharomyces_cerevisiae/Info/Index))**
 ### Adding track to DB
 * Download [gff3 file](ftp://ftp.ensemblgenomes.org/pub/fungi/release-34/gff3/saccharomyces_cerevisiae/Saccharomyces_cerevisiae.R64-1-1.34.gff3.gz).
@@ -14,16 +12,20 @@ perl convert_gff3_go_bed.pl Saccharomyces_cerevisiae.R64-1-1.34.gff3 sacCer.bed
 * Write your track info into: `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra`
 * Gene track for sacCer:
 `track ensGenesSacCer
+
 shortLabel Genes from Ensemble
+
 longLabel Protein-Coding Genes from Ensemble
+
 group genes
+
 visibility full
+
 type bed 8
+
 color 255,0,0
 `
 * Go back to directory `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/` and `make alpha`
-
-***
 
 ## **Yarrowia lipolytica genome ([yarLip](http://fungi.ensembl.org/Yarrowia_lipolytica/Info/Index))**
 ### Adding track to DB
