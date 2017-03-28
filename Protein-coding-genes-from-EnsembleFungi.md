@@ -11,6 +11,7 @@ perl convert_gff3_go_bed.pl Saccharomyces_cerevisiae.R64-1-1.34.gff3 sacCer.bed
 ### Update and show
 * Write your track info into: `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra`
 * Gene track for sacCer:
+
 `track ensGenesSacCer
 
 shortLabel Genes from Ensemble
@@ -36,14 +37,21 @@ color 255,0,0
 * Copy track to db with: `hgLoadBed yarLip1 ensGenesYarLip yarLip.bed`
 
 ### Update and show
-* Write your track info into: `/kentsrc/kent/src/hg/makeDb/trackDb/yarLip/yarLip1/trackDb.ra`
+* Write your track info into: `/kentsrc/kent/src/hg/makeDb/trackDb/yarLip/yarLip1/trackDb.ra` (For now there are no read permisions)
 * Gene track for yarLip:
+
 `track ensGenesYarLip
+
 shortLabel Genes from Ensemble
+
 longLabel Protein-Coding Genes from Ensemble
+
 group genes
+
 visibility full
+
 type bed 8
+
 color 255,0,0
 `
 * Go back to directory `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/` and `make alpha`
