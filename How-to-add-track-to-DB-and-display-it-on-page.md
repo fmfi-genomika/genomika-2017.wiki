@@ -14,7 +14,8 @@ Now we have to tell browser to display our track :).
 * Open file `/kentsrc/kent/src/hg/makeDb/trackDb/trackDb.ra` to see how tracks look like.
 * Write your track into: `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra` . My track:
 
-```track gc5Base_local 
+```
+track gc5Base_local 
 shortLabel GC Percent Local
 longLabel GC Percent in 5-Base Windows Local
 group map
