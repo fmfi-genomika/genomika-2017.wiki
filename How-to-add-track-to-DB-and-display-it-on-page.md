@@ -28,7 +28,7 @@ windowingFunction Mean
 color 0,0,0
 altColor 128,128,128
 viewLimits 30:70
-type bigWig 0 100
+type wig 0 100
 html gc5BaseLocal
 ```
 
@@ -39,6 +39,8 @@ html gc5BaseLocal
 * I had an error in browser with missing fileName column in my table. I tried to add column and fill it with text _file.txt_. Well, it does not work as you can see: http://genomika.compbio.fmph.uniba.sk/cgi-bin/hgTracks?db=sacCer3&lastVirtModeType=default&lastVirtModeExtraState=&virtModeType=default&virtMode=0&nonVirtPosition=&position=chrIV%3A767836-777835&hgsid=73_5sEJnJyfnBd4ug1dyLblCMuLaf6N
 
 Any suggestions? :)
+
+**Solution:**
 
 I had an incorrect type of data (bigWig), it should have been `type wig 0 100`.
 
