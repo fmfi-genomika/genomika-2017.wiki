@@ -12,20 +12,15 @@ This page explains how to add protein coding gene track to DB step by step. We f
 * Write your track info into: `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra`
 * Gene track for sacCer:
 
-`track ensGenesSacCer
-
+```
+track ensGenesSacCer
 shortLabel Genes from Ensemble
-
 longLabel Protein-Coding Genes from Ensemble
-
 group genes
-
 visibility full
-
 type bed 8
-
 color 255,0,0
-`
+```
 * Go back to directory `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/` and `make alpha`
 
 ## **Yarrowia lipolytica genome ([yarLip](http://fungi.ensembl.org/Yarrowia_lipolytica/Info/Index))**
@@ -41,18 +36,13 @@ color 255,0,0
 * Write your track info into: `/kentsrc/kent/src/hg/makeDb/trackDb/yarLip/yarLip1/trackDb.ra` (For now there are no read permisions)
 * Gene track for yarLip:
 
-`track ensGenesYarLip
-
+```
+track ensGenesYarLip
 shortLabel Genes from Ensemble
-
 longLabel Protein-Coding Genes from Ensemble
-
 group genes
-
 visibility full
-
 type bed 8
-
 color 255,0,0
-`
+```
 * Go back to directory `/kentsrc/kent/src/hg/makeDb/trackDb/yarLip/` and `make alpha`
