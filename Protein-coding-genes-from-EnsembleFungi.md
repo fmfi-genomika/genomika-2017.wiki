@@ -55,4 +55,4 @@ type bed 8
 
 color 255,0,0
 `
-* Go back to directory `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/` and `make alpha`
+* Go back to directory `/kentsrc/kent/src/hg/makeDb/trackDb/yarLip/` and `make alpha`
