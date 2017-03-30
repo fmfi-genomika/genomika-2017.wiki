@@ -1,0 +1,13 @@
+Reference organisms:
+* sacCer Saccharomyces cerevisiae strain S288c
+* yarLip Yarrowia lipolytica strain CLIB122
+
+Trees
+* e.g. paper [Reconstructing the Backbone of the Saccharomycotina Yeast Phylogeny Using Genome-Scale Data](http://www.g3journal.org/content/6/12/3927.full) Figure 3 or 7
+
+Yarrowia related organisms
+* [12 Yarrowia sp. genomes](https://www.ncbi.nlm.nih.gov/assembly?term=txid4951[Organism])
+** Most probably not published, RIKEN: "We perform genome sequencing of the important 100 eukaryotic microorganisms for the promotion of various studies."
+** Yarrowia deformans https://www.ncbi.nlm.nih.gov/genome/?term=txid1608523[orgn]
+** Y.lip. strain PO1f [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081999/]
+* [Nadsonia fulvescens var. elongata DSM 6958](https://www.ncbi.nlm.nih.gov/genome/18210)
