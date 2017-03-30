@@ -1,15 +1,23 @@
 **[[Home]]**
 
-**[[Basics of creating tracks]]**
+
+**HOWTOs**
+* [[Basics of creating tracks]]
+* [[Setting up a new organism]]
+* [[How to add track to DB and display it on page]]
 
 **Software installation**
 * [[Genome Browser]]
 
-**Data processing**
+**Data processing, adding tracks**
 * [[Genome fasta files]]
+* [[Creating GCpercent track]]
+* [[Protein coding genes from EnsembleFungi]]
+* [[RepeatMasker]]
 
 **Data sources**
 * [[Data sources overview]]
+* [[Comparative genomics]]
 * [[EnsembleFungi]]
 * [[FungiDB]]
 * [[KEGG db]]
