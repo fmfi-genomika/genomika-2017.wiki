@@ -11,3 +11,12 @@ Yarrowia related organisms
 ** Yarrowia deformans https://www.ncbi.nlm.nih.gov/genome/?term=txid1608523[orgn]
 ** Y.lip. strain PO1f [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081999/]
 * [Nadsonia fulvescens var. elongata DSM 6958](https://www.ncbi.nlm.nih.gov/genome/18210)
+
+S.cer. related organisms
+* USCS genome browser has sacPar, sacMik, sacKud, sacBay, sacCas, sacKlu
+** Saccharomyces paradoxus
+** Saccharomyces mikatae 
+** Saccharomyces kudriavzevii 
+** Saccharomyces bayanus nie je na strome?
+** Saccharomyces castelli aka Naumovozyma castellii
+** Saccharomyces kluyveri aka Lachancea kluyveri
