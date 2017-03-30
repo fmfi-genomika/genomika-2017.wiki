@@ -7,3 +7,5 @@ We start with genomes of [Saccharomyces cerevisiae](https://en.wikipedia.org/wik
 Existing resources: [[Data sources overview]]
 
 [[Basics of creating tracks]]
+
+[[Comparative genomics]]
