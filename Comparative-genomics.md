@@ -3,7 +3,7 @@ Reference organisms:
 * yarLip Yarrowia lipolytica strain CLIB122
 
 Trees
-* e.g. paper [Reconstructing the Backbone of the Saccharomycotina Yeast Phylogeny Using Genome-Scale Data](http://www.g3journal.org/content/6/12/3927.full) Figure 3 or 7
+* e.g. paper Shen et al 2016 [Reconstructing the Backbone of the Saccharomycotina Yeast Phylogeny Using Genome-Scale Data](http://www.g3journal.org/content/6/12/3927.full) Figure 3 or 7
 
 Yarrowia related organisms
 * [12 Yarrowia sp. genomes](https://www.ncbi.nlm.nih.gov/assembly?term=txid4951[Organism])
@@ -14,9 +14,9 @@ Yarrowia related organisms
 
 S.cer. related organisms
 * USCS genome browser has sacPar, sacMik, sacKud, sacBay, sacCas, sacKlu
-** Saccharomyces paradoxus
-** Saccharomyces mikatae 
-** Saccharomyces kudriavzevii 
-** Saccharomyces bayanus nie je na strome?
-** Saccharomyces castelli aka Naumovozyma castellii
-** Saccharomyces kluyveri aka Lachancea kluyveri
+  * Saccharomyces paradoxus
+  * Saccharomyces mikatae 
+  * Saccharomyces kudriavzevii 
+  * Saccharomyces bayanus not in the tree Shen et al 2016
+  * Saccharomyces castelli aka Naumovozyma castellii
+  * Saccharomyces kluyveri aka Lachancea kluyveri
