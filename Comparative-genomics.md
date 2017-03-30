@@ -7,9 +7,8 @@ Trees
 
 Yarrowia related organisms
 * [12 Yarrowia sp. genomes](https://www.ncbi.nlm.nih.gov/assembly?term=txid4951[Organism])
-** Most probably not published, RIKEN: "We perform genome sequencing of the important 100 eukaryotic microorganisms for the promotion of various studies."
-** Yarrowia deformans https://www.ncbi.nlm.nih.gov/genome/?term=txid1608523[orgn]
-** Y.lip. strain PO1f [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081999/]
+  * Most probably not published, RIKEN: "We perform genome sequencing of the important 100 eukaryotic microorganisms for the promotion of various studies.", e.g. [Yarrowia deformans](https://www.ncbi.nlm.nih.gov/genome/?term=txid1608523[orgn])
+  * [Y.lip. strain PO1f](https://www.ncbi.nlm.nih.gov/genome/194?genome_assembly_id=201942) [published](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081999/)
 * [Nadsonia fulvescens var. elongata DSM 6958](https://www.ncbi.nlm.nih.gov/genome/18210)
 
 S.cer. related organisms
