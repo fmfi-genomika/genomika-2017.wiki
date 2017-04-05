@@ -16,7 +16,14 @@ Files:
 * `/data/yarlip1/repeatMasker/yarLib1.fa.[masked,out]`
 * `/data/sacCer3/repeatMasker/sacCer3.fa.[masked,out]`
 
-## Creating and uploading track
+## Loading to browser
+
+I looked how they do it in [UCSC](https://github.com/ucscGenomeBrowser/kent/blob/master/src/hg/makeDb/doc/hg4.txt). They used `hgLoadOut`, which is dedicated only for outputs from RepeatMasker.
+
+So, the only thing you have to do, is run RepeatMasker, and load the `.out` file as `hgLoadOut sacCer3 sacCer3.fa.out`. It will automatically create track in browser, without running anything else. The track will contain all information from `.out` file.
+
+## [Old] Creating and uploading track
+I find out that outputs from RepeatMasker can be loaded without creating some special format, as described in paragraph above.
 
 * short perl script to convert output file `.out` to BED format (basically delete and reorder columns)
 * run `hgLoadBed sacCer3 repeat_local sacCer.bed`
