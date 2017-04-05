@@ -5,6 +5,7 @@
 * [[Basics of creating tracks]]
 * [[Setting up a Yarrowia lipolytica]]
 * [[How to add track to DB and display it on page]]
+* [[Workflow]]
 
 **Software installation**
 * [[Genome Browser]]
