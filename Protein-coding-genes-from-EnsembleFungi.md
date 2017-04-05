@@ -27,7 +27,7 @@ CREATE TABLE ensOtherLocal (
 );
 ```
 
-*Copy track to DB with: `hgLoadBed -allowStartEqualEnd sacCer3 ensOtherLocal otherFeatures.roman.bed -tab -sqlTable=ensOtherLocal.sql`
+* Copy track to DB with: `hgLoadBed -allowStartEqualEnd sacCer3 ensOtherLocal otherFeatures.roman.bed -tab -sqlTable=ensOtherLocal.sql`
 
 ### Update and show
 * Write your track info into: `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra`
