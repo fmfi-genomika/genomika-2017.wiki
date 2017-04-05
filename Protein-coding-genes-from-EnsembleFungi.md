@@ -9,7 +9,7 @@ This page explains how to add protein coding gene track to DB step by step. We f
 * Correct gene names with command: `cat sacCer.gtf | sed -e "s/CDS://" > sacCer3.roman.gtf`
 * Copy track to db with: `ldHgGene -gtf sacCer3 ensGenesLocal sacCer3.roman.gtf`
 * Correct otherFeatures names with command: `cat otherFeatures.bed | sed -re "s/(transcript:)([-a-zA-Z0-9\(\)]+)(\t[0-9\.]\t[-\+\.]\t[-a-zA-Z0-9\(\)]+,\smRNA)/\2_mRNA\3/" > otherFeatures.roman.bed`
-*Create sql:
+* Create sql:
 
 ```
 CREATE TABLE ensOtherLocal (
