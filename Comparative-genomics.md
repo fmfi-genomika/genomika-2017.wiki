@@ -91,3 +91,8 @@ Yarrowia lipolytica strain CLIB122 (reference)
 * Notes how it was created: 
   * https://raw.githubusercontent.com/ucscGenomeBrowser/kent/master/src/hg/makeDb/doc/hg18.txt (section  BLASTZ SELF)
   * https://github.com/ucscGenomeBrowser/kent/blob/master/src/hg/makeDb/doc/hg38/hg38.txt
+
+# Studying evolution in multiple alignments
+* SiPhy http://portals.broadinstitute.org/genome_bio/siphy/
+* Accelerated regions http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.0020168#s4
+* Phast http://compgen.cshl.edu/phast/
