@@ -1,16 +1,10 @@
-Reference organisms:
+# Multiple alignment of several species in maf format for sacCer
+
+Reference organism:
 * sacCer Saccharomyces cerevisiae strain S288c
-* yarLip Yarrowia lipolytica strain CLIB122
 
-Trees
+Tree
 * e.g. paper Shen et al 2016 [Reconstructing the Backbone of the Saccharomycotina Yeast Phylogeny Using Genome-Scale Data](http://www.g3journal.org/content/6/12/3927.full) Figure 3 or 7
-
-Yarrowia related organisms
-* [12 Yarrowia sp. genomes](https://www.ncbi.nlm.nih.gov/assembly?term=txid4951[Organism])
-  * Most probably not published, RIKEN: "We perform genome sequencing of the important 100 eukaryotic microorganisms for the promotion of various studies.", e.g. [Yarrowia deformans](https://www.ncbi.nlm.nih.gov/genome/?term=txid1608523[orgn])
-  * [Y.lip. strain PO1f](https://www.ncbi.nlm.nih.gov/genome/194?genome_assembly_id=201942) published: [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081999/)
-  * [Y.lip. strain W29/CLIB89](https://www.ncbi.nlm.nih.gov/genome/194?genome_assembly_id=285090) published: [paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0162363)
-* [Nadsonia fulvescens var. elongata DSM 6958](https://www.ncbi.nlm.nih.gov/genome/18210)
 
 S.cer. related organisms
 * USCS genome browser has sacPar, sacMik, sacKud, sacBay, sacCas, sacKlu
@@ -20,3 +14,65 @@ S.cer. related organisms
   * Saccharomyces bayanus not in the tree Shen et al 2016
   * Saccharomyces castelli aka Naumovozyma castellii
   * Saccharomyces kluyveri aka Lachancea kluyveri
+
+Software: tba package (installed on compbio, several different tools)
+* [manual](https://www.bx.psu.edu/miller_lab/dist/tba_howto.pdf)
+* tba needs sequence names in a special format >species:chrom:1:+:size Script to do that is at /projects2/schPom-orfs/scripts/preprocFa.pl but you can find a more authoritative one or write your own (e.g. run faSize -detailed to get chromosome sizes, the read fasta line by line and each time you see > change format and add size
+* also potentially find out what UCSC is using to make big alignments with many species
+
+Example of use of tba in a different project:
+
+```
+# preproc needs to seek in stream, does not work for pipes
+zcat ../orig-genomes/schCry.fa.gz > tmp
+../scripts/preprocFa.pl schCry < tmp > schCry
+rm tmp
+zcat ../orig-genomes/schJap.fa.gz > tmp
+../scripts/preprocFa.pl schJap < tmp > schJap
+rm tmp
+zcat ../orig-genomes/schOct.fa.gz > tmp
+../scripts/preprocFa.pl schOct < tmp > schOct
+rm tmp
+
+
+all_bz - F=schPom '((schPom (schOct schCry)) schJap)' >tasklist
+# run blastz (from tasklist)
+binqsub -N R-po 'blastzWrapper schPom schOct Y=9000 H=0  | lav2maf /dev/stdin schPom schOct | maf_sort /dev/stdin schPom > schPom.schOct.orig.maf'
+binqsub -N R-pc 'blastzWrapper schPom schCry Y=9000 H=0  | lav2maf /dev/stdin schPom schCry | maf_sort /dev/stdin schPom > schPom.schCry.orig.maf'
+binqsub -N R-pj 'blastzWrapper schPom schJap Y=9000 H=0  | lav2maf /dev/stdin schPom schJap | maf_sort /dev/stdin schPom > schPom.schJap.orig.maf'
+binqsub -N R-oc 'blastzWrapper schOct schCry Y=9000 H=0  | lav2maf /dev/stdin schOct schCry | maf_sort /dev/stdin schOct > schOct.schCry.orig.maf'
+binqsub -N R-oj 'blastzWrapper schOct schJap Y=9000 H=0  | lav2maf /dev/stdin schOct schJap | maf_sort /dev/stdin schOct > schOct.schJap.orig.maf'
+binqsub -N R-cj 'blastzWrapper schCry schJap Y=9000 H=0  | lav2maf /dev/stdin schCry schJap | maf_sort /dev/stdin schCry > schCry.schJap.orig.maf'
+# run single coverage (from tasklist)
+single_cov2 schPom.schOct.orig.maf R=schPom > schPom.schOct.sing.maf
+single_cov2 schPom.schCry.orig.maf R=schPom > schPom.schCry.sing.maf
+single_cov2 schPom.schJap.orig.maf R=schPom > schPom.schJap.sing.maf
+single_cov2 schOct.schCry.orig.maf  > schOct.schCry.sing.maf
+single_cov2 schOct.schJap.orig.maf  > schOct.schJap.sing.maf
+single_cov2 schCry.schJap.orig.maf  > schCry.schJap.sing.maf
+
+binqsub -N R-tba 'tba "((schPom (schOct schCry)) schJap)" *.sing.maf tmp.maf'
+# create order.list with one species per line
+mafOrder tmp.maf order.list tmp2.maf
+mafFilter -needComp=schPom -minRow=1 tmp2.maf >tmp3.maf
+# rejected needComp: 8715 blocks
+mafSplit -byTarget -useHashedName=16 ggg aln-parts/ tmp3.maf
+mkdir new-aln-parts
+ls aln-parts/* | perl -lane 'system("maf_sort $F[0] schPom >new-$F[0]")'
+# beware: arbitrary order of chromosomes: 
+cat new-aln-parts/* | grep -v eof > aln.maf
+```
+
+# Tracks for different strains
+Reference organisms:
+* sacCer Saccharomyces cerevisiae strain S288c
+* yarLip Yarrowia lipolytica strain CLIB122
+
+
+Yarrowia related organisms
+* [12 Yarrowia sp. genomes](https://www.ncbi.nlm.nih.gov/assembly?term=txid4951[Organism])
+  * Most probably not published, RIKEN: "We perform genome sequencing of the important 100 eukaryotic microorganisms for the promotion of various studies.", e.g. [Yarrowia deformans](https://www.ncbi.nlm.nih.gov/genome/?term=txid1608523[orgn])
+  * [Y.lip. strain PO1f](https://www.ncbi.nlm.nih.gov/genome/194?genome_assembly_id=201942) published: [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081999/)
+  * [Y.lip. strain W29/CLIB89](https://www.ncbi.nlm.nih.gov/genome/194?genome_assembly_id=285090) published: [paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0162363)
+* [Nadsonia fulvescens var. elongata DSM 6958](https://www.ncbi.nlm.nih.gov/genome/18210)
+
