@@ -1,5 +1,5 @@
-Easy way to create SGD/SGD Other tracks using followed commands apply on file S.cerevisiae.gff:
-The first script only edit url coding .
+Easy way to create SGD/SGD Other tracks using followed commands apply on file S.cerevisiae.gff. There are from file /kentsrc/kent/src/hg/makeDb/doc/sacCer3.txt. The first script only edit url coding, it is in directory 
+https://github.com/bbrejova/genomika-2017/tree/master/sgd
 
 * python urldecodegff.py S.cerevisiae.gff > sacCerDecoded.gff
 
