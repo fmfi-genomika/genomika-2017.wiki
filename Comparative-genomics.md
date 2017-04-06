@@ -19,6 +19,7 @@ Software: tba package (installed on compbio, several different tools)
 * [manual](https://www.bx.psu.edu/miller_lab/dist/tba_howto.pdf)
 * tba needs sequence names in a special format >species:chrom:1:+:size Script to do that is at /projects2/schPom-orfs/scripts/preprocFa.pl but you can find a more authoritative one or write your own (e.g. run faSize -detailed to get chromosome sizes, the read fasta line by line and each time you see > change format and add size
 * also potentially find out what UCSC is using to make big alignments with many species
+* Their HOWTO: http://genomewiki.ucsc.edu/index.php/Whole_genome_alignment_howto
 
 Example of use of tba in a different project:
 
@@ -93,6 +94,13 @@ Yarrowia lipolytica strain CLIB122 (reference)
   * https://github.com/ucscGenomeBrowser/kent/blob/master/src/hg/makeDb/doc/hg38/hg38.txt
 
 # Studying evolution in multiple alignments
-* SiPhy http://portals.broadinstitute.org/genome_bio/siphy/
-* Accelerated regions http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.0020168#s4
-* Phast http://compgen.cshl.edu/phast/
+* [SiPhy](http://portals.broadinstitute.org/genome_bio/siphy/)
+* [Accelerated regions](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.0020168#s4)
+* [Phast](http://compgen.cshl.edu/phast/)
+
+# Chains from protein alignments
+* [Chain format](https://genome.ucsc.edu/goldenpath/help/chain.html)
+* [More about chains and nets](http://genomewiki.ucsc.edu/index.php/Chains_Nets)
+* Export proteins from genepred files (from ensmebl track)
+* Align proteins, e.g. by program last (output in maf format, convert to psl by maf-convert), kepp only strong matches, convert from protein coordinates to genomic coordinates
+* Create chains, perhaps as in [howto](http://genomewiki.ucsc.edu/index.php/Whole_genome_alignment_howto#Example.2C_step_2:_Chaining)
