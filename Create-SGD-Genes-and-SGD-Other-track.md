@@ -3,7 +3,8 @@ The first script only edit url coding .
 
 * python urldecodegff.py S.cerevisiae.gff > sacCerDecoded.gff
 
-* kentsrc/kent/src/hg/makeDb/outside/yeast/hgSgdGff3/sgdGffToGtf.pl sacCerDecoded.gff > sacCer3.sgdGene.gtf 2> sacCer3.gtf.stderr
+We edit original script from kentsrc/kent/src/hg/makeDb/outside/yeast/hgSgdGff3/sgdGffToGtf.pl
+* /data/sacCer3/sgdTrack/sgdGffToGtf.pl sacCerDecoded.gff > sacCer3.sgdGene.gtf 2> sacCer3.gtf.stderr
 
 * cat sacCer3.sgdGene.gtf | sed -e "s/_CDS//" > sacCer3.sgdGene.roman.gtf
 
