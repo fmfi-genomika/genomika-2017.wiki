@@ -72,7 +72,7 @@ exonArrows on
 * Correct gene names with command: `cat yarLip.gtf | sed -e "s/CDS://" > yarLip1.roman.gtf`
 * Copy track to db with: `ldHgGene -gtf yarLip1 ensGenesLocal yarLip1.roman.gtf`
 * Correct otherFeatures names with command: `cat otherFeatures.bed | sed -re "s/(transcript:)([-a-zA-Z0-9\(\)]+)(\t[0-9\.]\t[-\+\.]\t[-a-zA-Z0-9\(\)]+,\smRNA)/\2_mRNA\3/" > otherFeatures.roman.bed`
-*Create sql:
+* Create sql:
 ```
 CREATE TABLE ensOtherLocal (
     bin smallint not null,	# Index field
