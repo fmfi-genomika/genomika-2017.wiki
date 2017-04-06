@@ -1,0 +1,16 @@
+# Step 1: get proteins from database
+
+```bash
+getRnaPred -peptides sacCer3 ensGene 'all' proteins_sacCer3.fa
+getRnaPred -peptides yarLip1 ensGenesLocal 'all' proteins_yarLip1.fa
+```
+# Step 2: get proteins to compbio server
+
+# Step 3: run interproscan on the compbio server
+Interproscan needs Java 1.6 or 1.7, so you need to install a local copy of Java 1.7 (from official page)
+
+```bash
+qsub -b y -cwd /home/askar/interproscan -i /home/askar/genomika_task2/protein_lessshort.fa -b /home/askar/genomika_task2/output_lessshort -dp  -f TSV -f GFF3
+```
+
+# Step 4: ...
