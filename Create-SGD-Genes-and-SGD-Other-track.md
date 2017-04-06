@@ -1,9 +1,11 @@
-Easy way to create SGD/SGD Other tracks using folowed commands apply on file S.cerevisiae.gff
+Easy way to create SGD/SGD Other tracks using followed commands apply on file S.cerevisiae.gff:
 
-    kensrc/kent/src/hg/makeDb/outside/yeast/hgSgdGff3/sgdGffToGtf.pl S.cerevisiae.gff > sacCer3.sgdGene.gtf 2> sacCer3.gtf.stderr
+python urldecodegff.py S.cerevisiae.gff > sacCerDecoded.gff
 
-    cat sacCer3.sgdGene.gtf | sed -e "s/_CDS//" > sacCer3.sgdGene.roman.gtf
+kentsrc/kent/src/hg/makeDb/outside/yeast/hgSgdGff3/sgdGffToGtf.pl sacCerDecoded.gff > sacCer3.sgdGene.gtf 2> sacCer3.gtf.stderr
 
-    hgsql -N -e "select name from sgdGene;" sacCer3 | sort -u > name.sgdGene.txt
+cat sacCer3.sgdGene.gtf | sed -e "s/_CDS//" > sacCer3.sgdGene.roman.gtf
 
-    hgLoadBed -allowStartEqualEnd sacCer3 sgdOther otherFeatures.bed -tab -sqlTable=kensrc/kent/src/hg/lib/sgdOther.sql  
+hgsql -N -e "select name from sgdGene;" sacCer3 | sort -u > name.sgdGene.txt
+
+hgLoadBed -allowStartEqualEnd sacCer3 sgdOther otherFeatures.bed -tab -sqlTable=kensrc/kent/src/hg/lib/sgdOther.sql  
