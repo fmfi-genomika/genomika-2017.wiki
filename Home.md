@@ -8,4 +8,6 @@ Existing resources: [[Data sources overview]]
 
 [[Basics of creating tracks]]
 
-[[Comparative genomics]]
+Next tasks
+* [[Comparative genomics]]
+* [[Expression]]
