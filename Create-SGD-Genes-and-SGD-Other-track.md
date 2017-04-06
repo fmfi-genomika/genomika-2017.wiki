@@ -1,10 +1,10 @@
 Easy way to create SGD/SGD Other tracks using followed commands apply on file S.cerevisiae.gff:
 
-(python urldecodegff.py S.cerevisiae.gff > sacCerDecoded.gff)
+* python urldecodegff.py S.cerevisiae.gff > sacCerDecoded.gff
 
-(kentsrc/kent/src/hg/makeDb/outside/yeast/hgSgdGff3/sgdGffToGtf.pl sacCerDecoded.gff > sacCer3.sgdGene.gtf 2> sacCer3.gtf.stderr)
+* kentsrc/kent/src/hg/makeDb/outside/yeast/hgSgdGff3/sgdGffToGtf.pl sacCerDecoded.gff > sacCer3.sgdGene.gtf 2> sacCer3.gtf.stderr
 
-(cat sacCer3.sgdGene.gtf | sed -e "s/_CDS//" > sacCer3.sgdGene.roman.gtf)
+cat sacCer3.sgdGene.gtf | sed -e "s/_CDS//" > sacCer3.sgdGene.roman.gtf
 
 hgsql -N -e "select name from sgdGene;" sacCer3 | sort -u > name.sgdGene.txt
 
