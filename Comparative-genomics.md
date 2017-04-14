@@ -63,6 +63,10 @@ ls aln-parts/* | perl -lane 'system("maf_sort $F[0] schPom >new-$F[0]")'
 # beware: arbitrary order of chromosomes: 
 cat new-aln-parts/* | grep -v eof > aln.maf
 ```
+## What we done
+We processed fa files with custom script. 
+Than we used following tree: '(((sacArb sacCer) (sacEub sacKud)) ((sacMik sacPar) sacUva))'
+
 
 # Tracks for different strains
 As an inspiration, see Genome variants on human genome version hg19 at http://genome-euro.ucsc.edu/
