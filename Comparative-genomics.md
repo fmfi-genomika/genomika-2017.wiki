@@ -7,13 +7,13 @@ Tree
 * e.g. paper Shen et al 2016 [Reconstructing the Backbone of the Saccharomycotina Yeast Phylogeny Using Genome-Scale Data](http://www.g3journal.org/content/6/12/3927.full) Figure 3 or 7
 
 S.cer. related organisms
-* USCS genome browser has sacPar, sacMik, sacKud, sacBay, sacCas, sacKlu
+* USCS genome browser has sacPar, sacMik, sacKud, sacEuby, sacCas, sacUva
   * Saccharomyces paradoxus
   * Saccharomyces mikatae 
   * Saccharomyces kudriavzevii 
-  * Saccharomyces bayanus not in the tree Shen et al 2016
+  * Saccharomyces eubayanus
   * Saccharomyces castelli aka Naumovozyma castellii
-  * Saccharomyces kluyveri aka Lachancea kluyveri
+  * Saccharomyces uvarum
 
 Software: tba package (installed on compbio, several different tools)
 * [manual](https://www.bx.psu.edu/miller_lab/dist/tba_howto.pdf)
@@ -65,8 +65,7 @@ cat new-aln-parts/* | grep -v eof > aln.maf
 ```
 ## What we done
 We processed fa files with custom script. 
-Than we used following tree: '(((sacArb sacCer) (sacEub sacKud)) ((sacMik sacPar) sacUva))'
-
+Than we used following tree: `(((((sacCer sacPar) sacMik) sacKud) sacArb) (sacEub sacUva))`
 
 # Tracks for different strains
 As an inspiration, see Genome variants on human genome version hg19 at http://genome-euro.ucsc.edu/
