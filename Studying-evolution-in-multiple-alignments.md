@@ -12,3 +12,12 @@
 phyloFit --tree "((((((sacCer3,sacPar),sacMik),sacKud),sacBay),sacCas),sacKlu)" --msa-format MAF multiz7way/maf/chrI.maf
 phyloP --msa-format MAF phyloFit.mod multiz7way/maf/chrI.maf > report.txt
 ```
+
+## Creating track
+History:
+```
+ln -s /gbdb/sacCer3/multiz7way/ .
+./doPhyloFit.sh
+./doPhyloP.sh
+ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloP7way.wig phyloP7way.wib > wigEncode.log 2>&1 &
+```
