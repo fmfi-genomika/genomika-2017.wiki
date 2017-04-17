@@ -20,4 +20,5 @@ ln -s /gbdb/sacCer3/multiz7way/ .
 ./doPhyloFit.sh
 ./doPhyloP.sh
 ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloP7way.wig phyloP7way.wib > wigEncode.log 2>&1 &
+hgLoadWiggle sacCer3 phyloP7way phyloP7way.wig -pathPrefix=/data/sacCer3/phyloP7wayTrack
 ```
