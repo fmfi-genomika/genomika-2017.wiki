@@ -22,3 +22,23 @@ ln -s /gbdb/sacCer3/multiz7way/ .
 ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloP7way.wig phyloP7way.wib > wigEncode.log 2>&1 &
 hgLoadWiggle sacCer3 phyloP7way phyloP7way.wig -pathPrefix=/data/sacCer3/phyloP7wayTrack
 ```
+
+Added few line to `sacCer/sacCer3/trackDb.ra`:
+```
+track phyloP7way
+shortLabel PhyloP 7way
+longLabel PhyloP 7way
+group compGeno
+visibility full
+noInherit on
+configurable on
+type wig -14.08 6.42
+maxHeightPixels 100:50:11
+viewLimits -4:4
+autoScale off
+spanList 1
+windowingFunction mean
+color 40,40,120
+altColor 120,40,40
+```
+And run `make alpha`.
