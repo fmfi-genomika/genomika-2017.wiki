@@ -109,7 +109,7 @@ Yarrowia lipolytica strain CLIB122 (reference)
 * Create chains, perhaps as in [howto](http://genomewiki.ucsc.edu/index.php/Whole_genome_alignment_howto#Example.2C_step_2:_Chaining)
 
 
-#Display alignments
+# Display alignments
 Na zaciatku bolo treba premenovat sacCer na sacCer3 v maf file, s tym som sa trapila niekolko hodin, kedze to hadzalo pochybne chyby…
 
 Sed -ie ‘s/sacCer/sacCer3/g’ aln.maf
