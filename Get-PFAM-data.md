@@ -13,4 +13,8 @@ Interproscan needs Java 1.6 or 1.7, so you need to install a local copy of Java 
 qsub -b y -cwd /home/askar/interproscan -i /home/askar/genomika_task2/protein_lessshort.fa -b /home/askar/genomika_task2/output_lessshort -dp  -f TSV -f GFF3
 ```
 
-# Step 4: ...
+# Step 4: get protein positions
+```bash
+hgsql sacCer3 -B -e "SELECT * FROM ensGene" > sacCer3_gene_positions.txt
+hgsql yarLip1 -B -e "SELECT * FROM ensGenesLocal" > yarLip1_gene_positions.txt
+```
