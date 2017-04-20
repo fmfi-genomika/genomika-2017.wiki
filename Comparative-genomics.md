@@ -107,3 +107,43 @@ Yarrowia lipolytica strain CLIB122 (reference)
 * Export proteins from genepred files (from ensmebl track)
 * Align proteins, e.g. by program last (output in maf format, convert to psl by maf-convert), kepp only strong matches, convert from protein coordinates to genomic coordinates
 * Create chains, perhaps as in [howto](http://genomewiki.ucsc.edu/index.php/Whole_genome_alignment_howto#Example.2C_step_2:_Chaining)
+
+
+#Display alignments
+Na zaciatku bolo treba premenovat sacCer na sacCer3 v maf file, s tym som sa trapila niekolko hodin, kedze to hadzalo pochybne chyby…
+
+Sed -ie ‘s/sacCer/sacCer3/g’ aln.maf
+
+V priecinku /data/sacCer3/similarOrganisms/alligned_data2 som natiahla maf file do databazy:
+
+hgLoadMafSummary sacCer3 sacCerMultAlignLocal aln.maf
+cp aln.maf /gbdb/sacCer3/sacCerMultAlignLocal/
+cd /gbdb/sacCer3/sacCerMultAlignLocal/
+hgLoadMaf sacCer3 sacCerMultAlignLocal
+
+Pridala som takyto track:
+track sacCerMultAlignLocal
+shortLabel saccerAlign
+longLabel Saccer Alignment
+group compGeno
+speciesOrder sacCer3 sacPar sacMik sacKud sacArb sacEub sacUva
+visibility full
+color 0,0,255
+type maf
+viewLimits 0:1
+autoScale off
+maxHeightPixels 50:50:11
+
+Ale track nic nezobrazuje
+
+Este som skusala robit conservation podla navodu http://genomewiki.ucsc.edu/index.php/Whole_genome_alignment_howto
+
+Nainstalovala som si phastcons podla navodu tu:
+https://github.com/CshlSiepelLab/phast
+
+A potom som skusala robit konzervaciu, ale stale mi pise, ze mam zly strom: 
+ (((((sacCer sacPar) sacMik) sacKud) sacArb) (sacEub sacUva))
+
+~/phast/bin/phyloFit -t "(sacCer3 (sacPar (sacMik (sacKud (sacArb (sacEub sacUva))))))" -i MAF maf/001.maf
+
+Dokonca aj ked som mu dala sacCer3 ako root
