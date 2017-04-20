@@ -1,7 +1,7 @@
 ## File preparation for self chains
-Create working directory for self chains 
-mkdir ~/blastzSelf
-In this directory create config file DEF and put following text.
+* Create working directory for self chains 
+* mkdir ~/blastzSelf
+* In this directory create config file DEF and put following text.
 ```
 SEQ1_DIR=~/blastzSelf/sacCer3/selfNib/sacCer3.2bit
 SEQ1_LEN=~/blastzSelf/sacCer3/self.sizes
@@ -17,32 +17,32 @@ BLASTZ=~/lastz-distrib-1.04.00/src/lastz
 export PATH=/usr/bin:/bin:/usr/local/bin
 ```
 
-Create sacCer3.2bit and self.sizes file from sacCer3.fa
+* Create sacCer3.2bit and self.sizes file from sacCer3.fa
 
 ```
 faToTwoBit sacCer3.fa sacCer3.2bit
 twoBitInfo sacCer3.2bit stdout | sort -k2rn > self.sizes
 ```
 
-Create directory `~blastzSelf/sacCer3/selfNib` and put sacCer3.2bit file there
-Put file self.sizes into directory `~blastzSelf/sacCer3/`
+* Create directory `~blastzSelf/sacCer3/selfNib` and put sacCer3.2bit file there
+* Put file self.sizes into directory `~blastzSelf/sacCer3/`
 
-Copy directory `/kentsrc/kent/src/hg/utils/automation/` into working directory
+* Copy directory `/kentsrc/kent/src/hg/utils/automation/` into working directory
 
-Replace file `automation/doBlastzChainNet.pl` with file [doBlastzChainNet.pl](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/doBlastzChainNet.pl)
+* Replace file `automation/doBlastzChainNet.pl` with file [doBlastzChainNet.pl](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/doBlastzChainNet.pl)
 
-Add file [HgLocaleScript.pm](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/HgLocaleScript.pm) to your working directory
+* Add file [HgLocaleScript.pm](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/HgLocaleScript.pm) to your working directory
 
 ## Run script
 
 `time perl automation/doBlastzChainNet.pl -verbose=2 -chainMinScore=10000 -chainLinearGap=medium `pwd`/DEF > blastz.out 2>&1 &
 `
 
-Chain was loaded into database.
+* Chain was loaded into database.
 
 ## Update and show
 
-Write track info into `kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra`
+* Write track info into `kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra`
 ```
 track chainSelf
 type chain sacCer3
@@ -60,4 +60,4 @@ chainLinearGap medium
 html chainNet
 ```
 
-Go back to directory `/kentsrc/kent/src/hg/makeDb/trackDb/` and `make alpha`
+* Go back to directory `/kentsrc/kent/src/hg/makeDb/trackDb/` and `make alpha`
