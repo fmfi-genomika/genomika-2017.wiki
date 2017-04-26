@@ -3,7 +3,7 @@ This page explains how to add protein coding gene track to DB step by step. We f
 ## **Saccharomyces cerevisiae genome ([sacCer](http://fungi.ensembl.org/Saccharomyces_cerevisiae/Info/Index))**
 ### Adding track to DB
 * Download [gff3 file](ftp://ftp.ensemblgenomes.org/pub/fungi/release-34/gff3/saccharomyces_cerevisiae/Saccharomyces_cerevisiae.R64-1-1.34.gff3.gz).
-* Convert gff3 file to gtf file with script (here will be link to script once it is available). Name of my file in gtf format is sacCer.gtf
+* Convert gff3 file to gtf file with script [ggf3togtf.pl](https://github.com/bbrejova/genomika-2017/blob/master/track_scripts/gff3togtf.pl). Name of my file in gtf format is sacCer.gtf
 `perl gff3togtf.pl Saccharomyces_cerevisiae.R64-1-1.34.gff3 > sacCer.gtf 2> sacCer.gtf.stderr`
 * Create folder for track for example `/data/sacCer3/geneTrackEnsemble` and put your file in gtf format and files which were created by script there.
 * Correct gene names with command: `cat sacCer.gtf | sed -e "s/CDS://" > sacCer3.roman.gtf`
@@ -65,7 +65,7 @@ exonArrows on
 ## **Yarrowia lipolytica genome ([yarLip](http://fungi.ensembl.org/Yarrowia_lipolytica/Info/Index))**
 ### Adding track to DB
 * Download [gff3 file](ftp://ftp.ensemblgenomes.org/pub/fungi/release-34/gff3/yarrowia_lipolytica/Yarrowia_lipolytica.GCA_000002525.1.34.gff3.gz).
-* Convert gff3 file to gtf file with script (here will be link to script once it is available). Name of my file in gtf format is yarLip.gtf
+* Convert gff3 file to gtf file with script ([gff3togtf.pl](https://github.com/bbrejova/genomika-2017/blob/master/track_scripts/gff3togtf.pl)). Name of my file in gtf format is yarLip.gtf
 
 `perl gff3togtf.pl Yarrowia_lipolytica.GCA_000002525.1.34.gff3 > yarLip.gtf 2> yarLip.gtf.stderr`
 * Create folder for track for example `/data/yarLip1/geneTrackEnsemble` and put your file in gtf format and other files created by script there.
