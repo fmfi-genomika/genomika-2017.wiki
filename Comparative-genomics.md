@@ -110,40 +110,40 @@ Yarrowia lipolytica strain CLIB122 (reference)
 
 
 # Display alignments
-Na zaciatku bolo treba premenovat sacCer na sacCer3 v maf file, s tym som sa trapila niekolko hodin, kedze to hadzalo pochybne chyby…
+Name of the organism in the alignments must be same as database name. So I replaced sacCer with sacCer3:
 
-Sed -ie ‘s/sacCer/sacCer3/g’ aln.maf
+`Sed -ie ‘s/sacCer/sacCer3/g’ aln.maf`
 
-V priecinku /data/sacCer3/similarOrganisms/alligned_data2 som natiahla maf file do databazy:
+In the directory `/data/sacCer3/similarOrganisms/alligned_data2` I run these commands to load sacCer to db:
 
-hgLoadMafSummary sacCer3 sacCerMultAlignLocal aln.maf
-cp aln.maf /gbdb/sacCer3/sacCerMultAlignLocal/
-cd /gbdb/sacCer3/sacCerMultAlignLocal/
-hgLoadMaf sacCer3 sacCerMultAlignLocal
+`hgLoadMafSummary sacCer3 sacCerMultAlignLocal aln.maf`
+`cp aln.maf /gbdb/sacCer3/sacCerMultAlignLocal/`
+`cd /gbdb/sacCer3/sacCerMultAlignLocal/`
+`hgLoadMaf sacCer3 sacCerMultAlignLocal`
 
-Pridala som takyto track:
-track sacCerMultAlignLocal
-shortLabel saccerAlign
-longLabel Saccer Alignment
-group compGeno
-speciesOrder sacCer3 sacPar sacMik sacKud sacArb sacEub sacUva
-visibility full
-color 0,0,255
-type maf
-viewLimits 0:1
-autoScale off
-maxHeightPixels 50:50:11
+I added this track to `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra`
+`track sacCerMultAlignLocal`
+`shortLabel saccerAlign`
+`longLabel Saccer Alignment`
+`group compGeno`
+`speciesOrder sacCer3 sacPar sacMik sacKud sacArb sacEub sacUva`
+`visibility full`
+`color 0,0,255`
+`type maf`
+`viewLimits 0:1`
+`autoScale off`
+`maxHeightPixels 50:50:11`
 
-Ale track nic nezobrazuje
+Track does not work, it is problably caused by wrong chromozome names in maf files. 
 
-Este som skusala robit conservation podla navodu http://genomewiki.ucsc.edu/index.php/Whole_genome_alignment_howto
+# Display conservation 
+How to from this page:
+[http://genomewiki.ucsc.edu/index.php/Whole_genome_alignment_howto](http://genomewiki.ucsc.edu/index.php/Whole_genome_alignment_howto)
 
-Nainstalovala som si phastcons podla navodu tu:
+I installed PhastCons:
 https://github.com/CshlSiepelLab/phast
 
-A potom som skusala robit konzervaciu, ale stale mi pise, ze mam zly strom: 
- (((((sacCer sacPar) sacMik) sacKud) sacArb) (sacEub sacUva))
+This command should compute model:
 
-~/phast/bin/phyloFit -t "(sacCer3 (sacPar (sacMik (sacKud (sacArb (sacEub sacUva))))))" -i MAF maf/001.maf
+~/phast/bin/phyloFit -t "(sacCer3, (sacPar, (sacMik, (sacKud, (sacArb, (sacEub, sacUva))))))" -i MAF maf/001.maf
 
-Dokonca aj ked som mu dala sacCer3 ako root
