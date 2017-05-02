@@ -29,3 +29,22 @@ hgsql yarLip1 -B -e "SELECT * FROM ensGenesLocal" > yarLip1_gene_positions.txt
 hgLoadBed yarLip1 pfam yarLip1_pfam.bed -tab
 hgLoadBed sacCer3 pfam sacCer3_pfam.bed -tab
 ```
+add stuff to `trackDb.ra`:
+
+```
+track pfam
+shortLabel Pfam
+longLabel Pfam
+group genes
+visibility full
+autoScale Off
+maxHeightPixels 128:36:16
+graphTypeDefault Bar
+gridDefault OFF
+windowingFunction Mean
+color 0,0,0
+altColor 128,128,128
+viewLimits 30:70
+type bed 12
+html pfam
+```
