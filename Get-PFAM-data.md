@@ -18,3 +18,14 @@ qsub -b y -cwd /home/askar/interproscan -i /home/askar/genomika_task2/protein_le
 hgsql sacCer3 -B -e "SELECT * FROM ensGene" > sacCer3_gene_positions.txt
 hgsql yarLip1 -B -e "SELECT * FROM ensGenesLocal" > yarLip1_gene_positions.txt
 ```
+
+# Step 5: convert positions to bed
+```bash
+./run_eval_pfam.sh
+```
+
+# Step 6: get stuff to DB
+```bash
+hgLoadBed yarLip1 pfam yarLip1_pfam.bed -tab
+hgLoadBed sacCer3 pfam sacCer3_pfam.bed -tab
+```
