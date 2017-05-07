@@ -100,6 +100,7 @@ Yarrowia lipolytica strain CLIB122 (reference)
 * [SiPhy](http://portals.broadinstitute.org/genome_bio/siphy/)
 * [Accelerated regions](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.0020168#s4)
 * [Phast](http://compgen.cshl.edu/phast/)
+* [GERP](http://mendel.stanford.edu/SidowLab/downloads/gerp/)
 
 # Chains from protein alignments
 * [Chain format](https://genome.ucsc.edu/goldenpath/help/chain.html)
