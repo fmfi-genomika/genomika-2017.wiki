@@ -1,21 +1,30 @@
-## We prepare sequences for subsequent comparison and alignment using lastal.
+## We prepare sequences for subsequent comparison and alignment using lastdb.
 
-lastdb -p sacCer proteins_sacCer3.fa 
+  lastdb -p sacCer proteins_sacCer3.fa
 
 ## It create many files: 
-    -ls
-    proteins_sacCer3.fa  sacCer.bck  sacCer.prj  sacCer.ssp  sacCer.tis  sgdOther.sql
-    proteins_yarLip1.fa  sacCer.des  sacCer.sds  sacCer.suf  sacCer3_gene_positions.txt
+  -ls
+  proteins_sacCer3.fa  sacCer.bck  sacCer.prj  sacCer.ssp  sacCer.tis  sgdOther.sql
+  proteins_yarLip1.fa  sacCer.des  sacCer.sds  sacCer.suf  sacCer3_gene_positions.txt
 
-Now create alignment between  sacCer and yarlip: 
-
-    lastal -p BL62 sacCer proteins_yarLip1.fa > haf.maf
-
-We need convert this to psl format:
-
-    maf-convert psl haf.maf > pls.psl
+## Now create alignment between  sacCer and yarlip: 
+  lastal -p BL62 sacCer proteins_yarLip1.fa > haf.maf
 
 About strong matches, we don’ t know, what score is consider for strong, find out so score is in interval 87 to 7847 
 
-    sed  's/score=//' haf.maf |grep "^a.*"| cut -d" " -f2 |sort -n > pom
-    sed ':a;N;$!ba;s/\n/ /g' pom > sorted
+So, we decided to use score greater than 500. Filter them by script _select_maf_alignments.py_ on our maf file with boundary 500 
+
+  python3 select_maf_alignments.py haf.maf 500 > alignments_500.maf
+
+## And then we need convert it to psl format:
+  maf-convert psl -p haf.maf > pls.psl
+
+
+## Next step is download information about both genomes, involves proteins positions and lengths of chomosones:
+  hgsql sacCer3 -B -e "SELECT chrom, size FROM chromInfo" > sacCer_chrom_lengths.txt
+  hgsql yarLip1 -B -e "SELECT chrom, size FROM chromInfo" > yarLip_chrom_lengths.txt
+  hgsql sacCer3 -B -e "SELECT * FROM ensGene" > sacCer3_gene_positions.txt
+  hgsql yarLip1 -B -e "SELECT * FROM ensGenesLocal" > yarLip1_gene_positions.txt
+
+
+# In file pls.psl we have protein alignment yarLip and Saccer. For create a new track we need convert from protein coordinates to genomic coordinates. For this purpose we create script _protein_psl_to_genome_psl.py_ , that use our psl file and files we created in previous step.
