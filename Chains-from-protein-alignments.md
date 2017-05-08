@@ -20,11 +20,11 @@ So, we decided to use score greater than 500. Filter them by script _select_maf_
     maf-convert psl -p haf.maf > pls.psl
 
 
-## Next step is download information about both genomes, involves proteins positions and lengths of chomosones:
+### Next step is download information about both genomes, involves proteins positions and lengths of chomosones:
     hgsql sacCer3 -B -e "SELECT chrom, size FROM chromInfo" > sacCer_chrom_lengths.txt
     hgsql yarLip1 -B -e "SELECT chrom, size FROM chromInfo" > yarLip_chrom_lengths.txt
     hgsql sacCer3 -B -e "SELECT * FROM ensGene" > sacCer3_gene_positions.txt
     hgsql yarLip1 -B -e "SELECT * FROM ensGenesLocal" > yarLip1_gene_positions.txt
 
 
-### In file pls.psl we have protein alignment yarLip and Saccer. For create a new track we need convert from protein coordinates to genomic coordinates. For this purpose we create script _protein_psl_to_genome_psl.py_ , that use our psl file and files we created in previous step.
+In file pls.psl we have protein alignment yarLip and Saccer. For create a new track we need convert from protein coordinates to genomic coordinates. For this purpose we create script _protein_psl_to_genome_psl.py_ , that use our psl file and files we created in previous step.
