@@ -63,9 +63,45 @@ ls aln-parts/* | perl -lane 'system("maf_sort $F[0] schPom >new-$F[0]")'
 # beware: arbitrary order of chromosomes: 
 cat new-aln-parts/* | grep -v eof > aln.maf
 ```
-## What we done
-We processed fa files with custom script. 
-Than we used following tree: `(((((sacCer sacPar) sacMik) sacKud) sacArb) (sacEub sacUva))`
+
+
+Example of use of tba in a our project:
+
+```
+# change script to_tba.py to contain correct file names
+# BE CAREFULL! REFERENCE ORGANISM MUST HAVE THE SAME NAME AS DATABASE (sacCer3, not sacCer).
+python to_tba.py
+
+mv *.fa usrname@server:/folder   # mofe files on some server
+rename 's/\.fa$//' *.fa  # strip the .fa
+
+# create tasks
+all_bz - F=sacCer3 '(((((sacCer3 sacPar) sacMik) sacKud) sacArb) (sacEub sacUva))' >tasklist
+
+# make them run in paralel
+perl -lane 'print "binqsub -N R-$. \"$_\""' tasklist > paralel_tasks
+grep "blastzWrapper" paralel_tasks > blast_tasks
+grep "single_cov2" paralel_tasks > cov_tasks
+
+# submit blast tasks
+bash blast_tasks
+
+# submit cov tasks, when blast tasks are done
+bash cov_tasks
+
+binqsub -N R-tba 'tba "(((((sacCer3 sacPar) sacMik) sacKud) sacArb) (sacEub sacUva))" *.sing.maf tmp.maf'
+# create order.list with one species per line
+mafOrder tmp.maf order.list tmp2.maf
+mafFilter -needComp=sacCer3 -minRow=1 tmp2.maf >tmp3.maf
+# rejected needComp: 8715 blocks
+mafSplit -byTarget -useHashedName=16 ggg aln-parts/ tmp3.maf
+mkdir new-aln-parts
+ls aln-parts/* | perl -lane 'system("maf_sort $F[0] sacCer3 >new-$F[0]")'
+# beware: arbitrary order of chromosomes: 
+cat new-aln-parts/* | grep -v eof > aln.maf
+```
+
+To show allignmenst on page, run `bash show_alignment.sh`.
 
 # Tracks for different strains
 As an inspiration, see Genome variants on human genome version hg19 at http://genome-euro.ucsc.edu/
