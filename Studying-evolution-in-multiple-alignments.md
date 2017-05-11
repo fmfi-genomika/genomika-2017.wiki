@@ -52,3 +52,11 @@ ln -s /data/sacCer3/similarOrganisms/alligned_data2/new-aln-parts maf
 ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloPalign.wig phyloPalign.wib > wigEncode.log 2>&1 &
 hgLoadWiggle sacCer3 phyloPalign phyloPalign.wig -pathPrefix=/data/sacCer3/phyloPalignTrack
 ```
+Last line output:
+```
+...
+WARNING: Exceeded chrXVI size 1033845 > 948066. dropping 85780 data point(s)
+...
+```
+
+Change `trackDb.ra` the same way as with the old alignments, only use new name `phyloPalign` and run `make alpha`.
