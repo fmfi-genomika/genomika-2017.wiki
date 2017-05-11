@@ -16,7 +16,7 @@ phyloP --msa-format MAF phyloFit.mod multiz7way/maf/chrI.maf > report.txt
 ## Creating track
 History:
 ```
-ln -s /gbdb/sacCer3/multiz7way/ .
+ln -s /gbdb/sacCer3/multiz7way/maf .
 ./doPhyloFit.sh
 ./doPhyloP.sh
 ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloP7way.wig phyloP7way.wib > wigEncode.log 2>&1 &
@@ -42,3 +42,13 @@ color 40,40,120
 altColor 120,40,40
 ```
 And run `make alpha`.
+
+## Creating track from new alignments
+
+```
+ln -s /data/sacCer3/similarOrganisms/alligned_data2/new-aln-parts maf
+./doPhyloFit.sh
+./doPhyloP.sh
+ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloPalign.wig phyloPalign.wib > wigEncode.log 2>&1 &
+hgLoadWiggle sacCer3 phyloPalign phyloPalign.wig -pathPrefix=/data/sacCer3/phyloPalignTrack
+```
