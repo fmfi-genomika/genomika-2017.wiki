@@ -153,23 +153,33 @@ Name of the organism in the alignments must be same as database name. So I repla
 
 In the directory `/data/sacCer3/similarOrganisms/alligned_data2` I run these commands to load sacCer to db:
 
-`hgLoadMafSummary sacCer3 sacCerMultAlignLocal aln.maf`
-`cp aln.maf /gbdb/sacCer3/sacCerMultAlignLocal/`
-`cd /gbdb/sacCer3/sacCerMultAlignLocal/`
-`hgLoadMaf sacCer3 sacCerMultAlignLocal`
+```
+cd /data/sacCer3/similarOrganisms/alligned_data
+sudo hgLoadMafSummary sacCer3 sacCerMultAlignLocal aln.maf
+sudo cp aln.maf /gbdb/sacCer3/sacCerMultAlignLocal/
+cd /gbdb/sacCer3/sacCerMultAlignLocal/
+sudo hgLoadMaf sacCer3 sacCerMultAlignLocal
+cd /kentsrc/kent/src/hg/makeDb/trackDb/
+make alpha
+```
 
-I added this track to `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra`
-`track sacCerMultAlignLocal`
-`shortLabel saccerAlign`
-`longLabel Saccer Alignment`
-`group compGeno`
-`speciesOrder sacCer3 sacPar sacMik sacKud sacArb sacEub sacUva`
-`visibility full`
-`color 0,0,255`
-`type maf`
-`viewLimits 0:1`
-`autoScale off`
-`maxHeightPixels 50:50:11`
+
+Before I added this track to `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra`:
+
+```
+track sacCerMultAlignLocal2
+shortLabel saccerAlign
+longLabel Saccer Alignment
+group compGeno
+speciesOrder sacCer3 sacPar sacMik sacKud sacArb sacEub sacUva
+visibility full
+color 0,0,255
+type wigMaf
+viewLimits 0:1
+autoScale off
+maxHeightPixels 50:50:11
+```
+
 
 Track does not work, it is problably caused by wrong chromozome names in maf files. 
 
