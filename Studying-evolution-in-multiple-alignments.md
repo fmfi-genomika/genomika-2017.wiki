@@ -17,7 +17,7 @@ phyloP --msa-format MAF phyloFit.mod multiz7way/maf/chrI.maf > report.txt
 History:
 ```
 ln -s /gbdb/sacCer3/multiz7way/maf .
-./doPhyloFit.sh
+./doPhyloFit.sh "((((((sacCer3,sacPar),sacMik),sacKud),sacBay),sacCas),sacKlu)"
 ./doPhyloP.sh
 ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloP7way.wig phyloP7way.wib > wigEncode.log 2>&1 &
 hgLoadWiggle sacCer3 phyloP7way phyloP7way.wig -pathPrefix=/data/sacCer3/phyloP7wayTrack
@@ -47,7 +47,7 @@ And run `make alpha`.
 
 ```
 ln -s /data/sacCer3/similarOrganisms/alligned_data2/new-aln-parts maf
-./doPhyloFit.sh
+./doPhyloFit.sh "(sacCer3, (sacPar, (sacMik, (sacKud, (sacArb, (sacEub, sacUva))))))"
 ./doPhyloP.sh
 ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloPalign.wig phyloPalign.wib > wigEncode.log 2>&1 &
 hgLoadWiggle sacCer3 phyloPalign phyloPalign.wig -pathPrefix=/data/sacCer3/phyloPalignTrack
