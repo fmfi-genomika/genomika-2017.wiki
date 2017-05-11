@@ -14,6 +14,7 @@
 * [[Genome fasta files]]
 * [[Creating GCpercent track]]
 * [[Protein coding genes from EnsembleFungi]]
+* [[Protein coding genes from NCBI RefSeq]]
 * [[RepeatMasker]]
 
 **Data sources**
