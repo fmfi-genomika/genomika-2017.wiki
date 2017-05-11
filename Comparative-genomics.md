@@ -191,6 +191,7 @@ I installed PhastCons:
 https://github.com/CshlSiepelLab/phast
 
 At first it is necessary to compute a model in a `/data/sacCer3/similarOrganisms/alligned_data2`:
+
 `~/phast/bin/phyloFit -t "(sacCer3, (sacPar, (sacMik, (sacKud, (sacArb, (sacEub, sacUva))))))" -i MAF maf/32649.maf`
 
 Then I run script:
