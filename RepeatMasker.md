@@ -31,10 +31,10 @@ I find out that outputs from RepeatMasker can be loaded without creating some sp
 
 ```
 track repeat_local
-shortLabel Repeats
-longLabel Repeats from repeat Masker
+shortLabel RepeatMasker (Local)
+longLabel Repeating Elements by RepeatMasker  (Local)
 group varRep
-visibility full
+visibility pack
 type bed 6
 colorByStrand 255,0,0 0,0,255
 ```
