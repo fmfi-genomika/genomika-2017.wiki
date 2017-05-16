@@ -10,7 +10,7 @@ https://github.com/bbrejova/genomika-2017/blob/master/telomericRepeats/findRepea
 `hgLoadBed yarLip1 telomeric_repeat_local telomeric.bed`
 3. track data in trackDb.ra:
 ``` 
-track telomeric_repeat_local
+track telomericRepeat_local
 shortLabel Telomeric Repeats
 longLabel Telomeric Repeats
 group map
