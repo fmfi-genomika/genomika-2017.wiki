@@ -38,6 +38,13 @@ html gc5BaseLocal
 ## Missing fileName column
 * I had an error in browser with missing fileName column in my table. I tried to add column and fill it with text _file.txt_. Well, it does not work as you can see: http://genomika.compbio.fmph.uniba.sk/cgi-bin/hgTracks?db=sacCer3&lastVirtModeType=default&lastVirtModeExtraState=&virtModeType=default&virtMode=0&nonVirtPosition=&position=chrIV%3A767836-777835&hgsid=73_5sEJnJyfnBd4ug1dyLblCMuLaf6N
 
+## Adding description
+If you want your track to have custom html description, you can do it with our custom script (not sure if there is a better way to do it). First create your desired html. Example html is at `trackDescriptions/decsription.txt`, please follow it's style. 
+
+Then run `python3 loadDescription.py <database> <password> <track> <html_file>` at `trackDescriptions` directory. It should work.
+
+#### Footnote
+
 Any suggestions? :)
 
 **Solution:**
