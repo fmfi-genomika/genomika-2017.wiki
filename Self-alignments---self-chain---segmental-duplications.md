@@ -33,7 +33,7 @@ twoBitInfo sacCer3.2bit stdout | sort -k2rn > self.sizes
 
 * Replace file `automation/doBlastzChainNet.pl` with file [doBlastzChainNet.pl](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/doBlastzChainNet.pl)
 
-* Add file [HgLocaleScript.pm](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/HgLocaleScript.pm) to your working directory
+* Add files [HgLocaleScript.pm](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/HgLocaleScript.pm) and [dropSelf.pl](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/dropSelf.pl) to your working directory
 
 ## Run script
 
@@ -101,7 +101,7 @@ twoBitInfo yarLip1.2bit stdout | sort -k2rn > self.sizes
 
 * Replace file `automation/doBlastzChainNet.pl` with file [doBlastzChainNet.pl](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/doBlastzChainNet.pl)
 
-* Add file [HgLocaleScript.pm](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/HgLocaleScript.pm) to your working directory
+* Add files [HgLocaleScript.pm](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/HgLocaleScript.pm) and [dropSelf.pl](https://github.com/bbrejova/genomika-2017/blob/master/selfChains/dropSelf.pl) to your working directory
 
 ## Run script
 
