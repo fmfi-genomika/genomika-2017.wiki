@@ -1,11 +1,9 @@
-# Links
-* [SiPhy](http://portals.broadinstitute.org/genome_bio/siphy/)
-* [Accelerated regions](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.0020168#s4)
-* [Phast](http://compgen.cshl.edu/phast/)
-
 # Phast
+Installing:
 * downloaded `deb` package from [Phast](http://compgen.cshl.edu/phast/)
 * installed by `dpkg -i phast.v1_4.x86_64.deb`
+
+Running:
 * need to run [phyloFit](http://compgen.cshl.edu/phast/help-pages/phyloFit.txt) and [phyloP](http://compgen.cshl.edu/phast/help-pages/phyloP.txt)
   * tree for phyloFit: `((((((sacCer3,sacPar),sacMik),sacKud),sacBay),sacCas),sacKlu)`
 ```
@@ -23,7 +21,7 @@ ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloP7way.wig phyloP7way.wib
 hgLoadWiggle sacCer3 phyloP7way_local phyloP7way.wig -pathPrefix=/data/sacCer3/phyloP7wayTrack
 ```
 
-Added few line to `sacCer/sacCer3/trackDb.ra`:
+Added few lines to `sacCer/sacCer3/trackDb.ra`:
 ```
 track phyloP7way_local
 shortLabel Multiz7way Cons. (local)
@@ -45,6 +43,7 @@ And run `make alpha`.
 
 ## Creating track from new alignments
 
+History:
 ```
 ln -s /data/sacCer3/similarOrganisms/alligned_data2/new-aln-parts maf
 ./doPhyloFit.sh "(sacCer3, (sacPar, (sacMik, (sacKud, (sacArb, (sacEub, sacUva))))))"
@@ -52,6 +51,7 @@ ln -s /data/sacCer3/similarOrganisms/alligned_data2/new-aln-parts maf
 ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloPalign.wig phyloPalign.wib > wigEncode.log 2>&1 &
 hgLoadWiggle sacCer3 phyloPalign_local phyloPalign.wig -pathPrefix=/data/sacCer3/phyloPalignTrack
 ```
+
 Last line output:
 ```
 ...
