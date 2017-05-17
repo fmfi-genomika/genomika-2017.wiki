@@ -24,7 +24,23 @@ hgLoadWiggle sacCer3 phyloP7way_local phyloP7way.wig -pathPrefix=/data/sacCer3/p
 ```
 
 Added few line to `sacCer/sacCer3/trackDb.ra`:
-c
+```
+track phyloPalign_local
+shortLabel Multiz7way Cons. (local)
+longLabel Multiz7way Conservation by PhyloP (local)
+group compGeno
+visibility full
+noInherit on
+configurable on
+type wig -14.08 6.42
+maxHeightPixels 100:50:11
+viewLimits -4:4
+autoScale off
+spanList 1
+windowingFunction mean
+color 40,40,120
+altColor 120,40,40
+```
 And run `make alpha`.
 
 ## Creating track from new alignments
