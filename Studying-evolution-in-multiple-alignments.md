@@ -25,7 +25,7 @@ hgLoadWiggle sacCer3 phyloP7way_local phyloP7way.wig -pathPrefix=/data/sacCer3/p
 
 Added few line to `sacCer/sacCer3/trackDb.ra`:
 ```
-track phyloPalign_local
+track phyloP7way_local
 shortLabel Multiz7way Cons. (local)
 longLabel Multiz7way Conservation by PhyloP (local)
 group compGeno
