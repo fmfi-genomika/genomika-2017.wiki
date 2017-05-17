@@ -20,14 +20,35 @@ ln -s /gbdb/sacCer3/multiz7way/maf .
 ./doPhyloFit.sh "((((((sacCer3,sacPar),sacMik),sacKud),sacBay),sacCas),sacKlu)"
 ./doPhyloP.sh
 ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloP7way.wig phyloP7way.wib > wigEncode.log 2>&1 &
-hgLoadWiggle sacCer3 phyloP7way phyloP7way.wig -pathPrefix=/data/sacCer3/phyloP7wayTrack
+hgLoadWiggle sacCer3 phyloP7way_local phyloP7way.wig -pathPrefix=/data/sacCer3/phyloP7wayTrack
 ```
 
 Added few line to `sacCer/sacCer3/trackDb.ra`:
+c
+And run `make alpha`.
+
+## Creating track from new alignments
+
 ```
-track phyloP7way
-shortLabel PhyloP 7way
-longLabel PhyloP 7way
+ln -s /data/sacCer3/similarOrganisms/alligned_data2/new-aln-parts maf
+./doPhyloFit.sh "(sacCer3, (sacPar, (sacMik, (sacKud, (sacArb, (sacEub, sacUva))))))"
+./doPhyloP.sh
+ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloPalign.wig phyloPalign.wib > wigEncode.log 2>&1 &
+hgLoadWiggle sacCer3 phyloPalign_local phyloPalign.wig -pathPrefix=/data/sacCer3/phyloPalignTrack
+```
+Last line output:
+```
+...
+WARNING: Exceeded chrXVI size 1033845 > 948066. dropping 85780 data point(s)
+...
+```
+
+Change `trackDb.ra` in similar way as with the old alignments, only use new name `phyloPalign_local` and run `make alpha`.
+
+```
+track phyloPalign_local
+shortLabel Align Cons. (local)
+longLabel New Alignment Conservation by PhyloP (local)
 group compGeno
 visibility full
 noInherit on
@@ -41,22 +62,3 @@ windowingFunction mean
 color 40,40,120
 altColor 120,40,40
 ```
-And run `make alpha`.
-
-## Creating track from new alignments
-
-```
-ln -s /data/sacCer3/similarOrganisms/alligned_data2/new-aln-parts maf
-./doPhyloFit.sh "(sacCer3, (sacPar, (sacMik, (sacKud, (sacArb, (sacEub, sacUva))))))"
-./doPhyloP.sh
-ls wigs/* -format -1 | xargs cat | wigEncode stdin phyloPalign.wig phyloPalign.wib > wigEncode.log 2>&1 &
-hgLoadWiggle sacCer3 phyloPalign phyloPalign.wig -pathPrefix=/data/sacCer3/phyloPalignTrack
-```
-Last line output:
-```
-...
-WARNING: Exceeded chrXVI size 1033845 > 948066. dropping 85780 data point(s)
-...
-```
-
-Change `trackDb.ra` the same way as with the old alignments, only use new name `phyloPalign` and run `make alpha`.
