@@ -1,5 +1,5 @@
 ## RepeatMasker Download and Installation
-There is whole [quide](http://www.repeatmasker.org/RMDownload.html), which includes registration on [giri](http://www.girinst.org/) (it can take 1-2 days to review your registration).
+There is whole [guide](http://www.repeatmasker.org/RMDownload.html), which includes registration on [giri](http://www.girinst.org/) (it can take 1-2 days to review your registration).
 
 One additional thing (if you don't have it already) is to install perl packege: `libtext-soundex-perl`.
 
