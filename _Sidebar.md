@@ -12,6 +12,8 @@
 
 **Data processing, adding tracks**
 * [[Genome fasta files]]
+
+**Tracks**
 * [[Creating GCpercent track]]
 * [[Protein coding genes from EnsembleFungi]]
 * [[Protein coding genes from NCBI RefSeq]]
