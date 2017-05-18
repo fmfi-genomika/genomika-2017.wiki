@@ -16,7 +16,7 @@
 **Tracks**
 * **Comparativ genomics**
   * [[Alignments]]
-  * [[Comparativ genomics track]]
+  * [[Comparative genomics track]]
   * [[Chains from protein alignments]]
   * [[Data]]
   * [[Conservation]]
