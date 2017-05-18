@@ -14,11 +14,11 @@
 * [[Genome fasta files]]
 
 **Tracks**
-* **Conservation**
+* **Comparativ genomics**
   * [[Alignments]]
   * [[Comparativ genomics track]]
   * [[Chains from protein alignments]]
-  * [[Comparative genomics]]
+  * [[Data]]
   * [[Conservation]]
 * [[Creating GCpercent track]]
 * [[Protein coding genes from EnsembleFungi]]
