@@ -38,13 +38,7 @@ If you want your track to have custom html description, you can do it with our c
 
 Then run `python3 loadDescription.py <database> <password> <track> <html_file>` at `trackDescriptions` directory. It should work.
 
-#### Footnote
 
-Any suggestions? :)
-
-**Solution:**
-
-I had an incorrect type of data (bigWig), it should have been `type wig 0 100`.
 
 
 
