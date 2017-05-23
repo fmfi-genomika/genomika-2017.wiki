@@ -14,7 +14,7 @@
 * [[Genome fasta files]]
 
 **Tracks**
-* **Comparativ genomics**
+* **Comparative genomics**
   * [[Alignments]]
   * [[Comparative genomics track]]
   * [[Chains from protein alignments]]
