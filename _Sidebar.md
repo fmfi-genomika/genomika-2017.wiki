@@ -20,6 +20,7 @@
   * [[Chains from protein alignments]]
   * [[Data]]
   * [[Conservation]]
+  * [[Strain comparison]]
 * [[Creating GCpercent track]]
 * [[Protein coding genes from EnsembleFungi]]
 * [[Protein coding genes from NCBI RefSeq]]
