@@ -1,13 +1,15 @@
 # Tracks for different strains
 
 We have our reference genome assembly and an assembly of different strain we would like to compare (both in FASTA format). Edit chromosomal names in second strain FASTA if necessary!
+
 We will use [c-sibelia](http://bioinf.spbau.ru/sibelia) to create a Variant Call Format file (.vcf) that contains variations between reference and our second assembly sequence:
 `c-sibelia <reference>.fa <assembly>.fa`
 
 Now we have to process our produced VCF file so UCSC can display it correctly.
 
 First, we have to compress VCF. That will leave us with `.vcf.gz` file:
-bgzip <name>.vcf
+
+`bgzip <name>.vcf`
 
 As a second step, we will create an index file for our compressed vcf.gz:
 
@@ -28,9 +30,10 @@ group varRep
 ```
 Change your working directory to `/kentsrc/kent/src/hg/makeDb/trackDb` and `make alpha`.
 
-Now .vcf file should be avilable as track on Genome Browser.
+Now .vcf file should be available as track on Genome Browser.
 
 Strains used in comparisons:
+
 Saccharomyces cerevisiae strain S288c (reference)
 * [S.cer strain Sigma1278b](https://www.ncbi.nlm.nih.gov/genome/15?genome_assembly_id=22536)
 * [S.cer strain AWRI796](https://www.ncbi.nlm.nih.gov/genome/15?genome_assembly_id=22537)
