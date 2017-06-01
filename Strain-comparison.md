@@ -3,6 +3,7 @@
 We have our reference genome assembly and an assembly of different strain we would like to compare (both in FASTA format). Edit chromosomal names in second strain FASTA if necessary!
 
 We will use [c-sibelia](http://bioinf.spbau.ru/sibelia) to create a Variant Call Format file (.vcf) that contains variations between reference and our second assembly sequence:
+
 `c-sibelia <reference>.fa <assembly>.fa`
 
 Now we have to process our produced VCF file so UCSC can display it correctly.
