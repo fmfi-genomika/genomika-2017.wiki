@@ -4,14 +4,6 @@
 getRnaPred -peptides sacCer3 ensGene 'all' proteins_sacCer3.fa
 getRnaPred -peptides yarLip1 ensGenesLocal 'all' proteins_yarLip1.fa
 ```
-# Step 2: get proteins to compbio server
-
-# Step 3: run interproscan on the compbio server
-Interproscan needs Java 1.6 or 1.7, so you need to install a local copy of Java 1.7 (from official page)
-
-```bash
-qsub -b y -cwd /home/askar/interproscan -i /home/askar/genomika_task2/protein_lessshort.fa -b /home/askar/genomika_task2/output_lessshort -dp  -f TSV -f GFF3
-```
 
 # Step 4: get protein positions
 ```bash
@@ -21,6 +13,10 @@ hgsql yarLip1 -B -e "SELECT * FROM ensGenesLocal" > yarLip1_gene_positions.txt
 
 # Step 5: get correspondence between uniprot gene notation and local gene notation
 ```bash
+
+blat proteins_sacCer3.fa uniprot_sacCer.fasta  -prot output_sacCer.psl
+blat proteins_yarLip1.fa uniprot_yarLip.fasta  -prot output_yarLip.psl
+
 bash get_mapping.sh
 ```
 
