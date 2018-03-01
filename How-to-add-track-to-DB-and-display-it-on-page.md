@@ -9,8 +9,8 @@
 
 ## Update and show
 Now we have to tell browser to display our track :).
-* Open file `/kentsrc/kent/src/hg/makeDb/trackDb/trackDb.ra` to see how tracks look like.
-* Write your track into: `/kentsrc/kent/src/hg/makeDb/trackDb/sacCer/sacCer3/trackDb.ra` . My track:
+* Open file `/kentsrc/trackDb/trackDb.ra` to see how tracks look like.
+* Write your track into: `/kentsrc/trackDb/sacCer/sacCer3/trackDb.ra` . My track:
 
 ```
 track gc5Base_local 
@@ -30,8 +30,9 @@ type wig 0 100
 html gc5BaseLocal
 ```
 
-* go back to directory `/kentsrc/kent/src/hg/makeDb/trackDb/` and run `make alpha`
+* go back to directory `/kentsrc/trackDb/` and run `make alpha`
 * now open browser and it should be working :) 
+* once you are happy with the result, create a pull request to git
 
 ## Adding description
 If you want your track to have custom html description, you can do it with our custom script (not sure if there is a better way to do it). First create your desired html. Example html is at `trackDescriptions/decsription.txt`, please follow it's style. 
