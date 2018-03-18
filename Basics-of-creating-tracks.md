@@ -1,5 +1,16 @@
 Here are basic facts needed for working on the server and creating new tracks
 
+# Getting Access to MySQL
+
+Copy file /data/.hg.conf to your home directory! (this will allow database access)
+Set rights:
+
+    chmod og-rw ~/.hg.conf
+
+Access sacCer3 database:
+
+    hgsql sacCer3
+
 # Basic documentation
 
 The following files on the server contain some basic documentation:
@@ -19,14 +30,3 @@ Final files used in the browser, which are not stored in the database (genome se
 * /gbdb/sacCer3
 
 Make all files readable and writable for www-data
-
-# Database
-
-Copy file /data/.hg.conf to your home directory! (this will allow database access)
-Set rights:
-
-    chmod og-rw ~/.hg.conf
-
-Access sacCer3 database:
-
-    hgsql sacCer3
