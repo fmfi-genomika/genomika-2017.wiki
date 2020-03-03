@@ -5,6 +5,7 @@ Here are basic facts needed for working on the server and creating new tracks
 Copy file /data/.hg.conf to your home directory! (this will allow database access)
 Set rights:
 
+    cp /data/.hg.conf ~
     chmod og-rw ~/.hg.conf
 
 Access sacCer3 database:
